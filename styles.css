@@ -241,3 +241,61 @@ img { max-width: 100%; height: auto; display: block; }
   .art__side { position: static; }
   .art { padding: 56px 0 72px; }
 }
+
+/* JUSLETTER */
+.draft-banner { background: #F6E7C8; color: #5A3E16; text-align: center; padding: 10px 16px; font: 600 .9375rem var(--display); }
+.post__head { background: radial-gradient(1000px 500px at 85% 20%, #16284A 0%, var(--night) 60%); color: #fff; padding: 56px 0 64px; }
+.post__wrap { max-width: 780px; }
+.post__meta, .card__meta { display: flex; flex-wrap: wrap; gap: 8px; font: 600 .875rem var(--display); margin: 0; }
+.post__meta a { color: var(--gold); text-decoration: none; }
+.post__meta span, .card__meta span { padding: 4px 10px; border-radius: 999px; background: rgba(227,201,166,.14); color: var(--gold); }
+.card__meta span { background: var(--mist); color: var(--ink-soft); }
+.post__head h1 { margin-top: 24px; font-size: clamp(2.25rem, 4.6vw, 3.5rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+.post__summary { margin-top: 20px; font-size: 1.25rem; color: var(--on-dark); }
+.post__byline { margin-top: 24px; font: 500 .9375rem var(--display); color: var(--on-dark); }
+.post__body { padding-top: 56px; padding-bottom: 80px; font-size: 1.125rem; line-height: 1.8; }
+.post__body > p + p { margin-top: 18px; }
+.post__body h2 { font-size: 1.75rem; margin: 48px 0 16px; }
+.post__body ul, .post__body ol { padding-left: 1.3em; margin: 16px 0; }
+.post__body li + li { margin-top: 8px; }
+.post__body li::marker { color: var(--bronze); font-weight: 700; }
+.comment { margin: 48px 0; padding: 32px 36px; border-radius: 24px; background: var(--night); color: #E8ECF3; font-size: 1.0625rem; }
+.comment p + p { margin-top: 14px; }
+.comment strong { display: block; font: 700 1.125rem var(--display); color: var(--gold); margin-bottom: 4px; }
+.post__sources { margin-top: 48px; border-top: 2px solid var(--ink); padding-top: 16px; }
+.post__sources h2 { font-size: 1.125rem; margin: 0 0 8px; }
+.post__sources ul { list-style: none; padding: 0; margin: 0; font: 400 .9375rem/1.6 var(--display); }
+.post__sources li { margin: 4px 0; }
+.post__author { margin-top: 32px; font: 500 .9375rem/1.6 var(--display); color: var(--ink-soft); }
+.post__cta { margin-top: 40px; padding: 28px 32px; border-radius: 24px; background: var(--mist); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.post__cta p { flex: 1 1 100%; margin: 0; }
+.more { background: var(--mist); padding: 72px 0; }
+.more h2 { font-size: 2rem; }
+.more__list { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.more__list a { display: block; height: 100%; background: #fff; border-radius: 20px; padding: 24px; text-decoration: none; font: 700 1.125rem/1.3 var(--display); }
+.more__list span { display: block; font: 600 .8125rem var(--display); color: var(--bronze); margin-bottom: 8px; }
+.jl-hero { background: var(--night); color: #fff; padding: 64px 0 56px; }
+.jl-hero h1 { font-size: clamp(3.5rem, 10vw, 8rem); font-weight: 800; letter-spacing: -0.055em; color: #fff; }
+.jl-hero p { margin-top: 16px; max-width: 60ch; color: var(--on-dark); font-size: 1.1875rem; }
+.jl-cats { display: flex; flex-wrap: wrap; gap: 8px; }
+.jl-cats span { padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(227,201,166,.4); color: var(--gold); font: 600 .875rem var(--display); }
+.jl-lead { padding: 56px 0 24px; }
+.jl-lead__link { display: block; text-decoration: none; border-top: 4px solid var(--bronze); padding-top: 28px; }
+.jl-lead h2 { margin-top: 18px; font-size: clamp(2rem, 4.4vw, 3.5rem); font-weight: 800; letter-spacing: -0.035em; max-width: 22ch; }
+.jl-lead__link:hover h2 { color: var(--bronze); }
+.jl-lead p { margin-top: 16px; max-width: 70ch; color: var(--ink-soft); font-size: 1.125rem; }
+.card__date { font: 500 .875rem var(--display); color: var(--ink-soft); }
+.jl-list { padding: 48px 0 88px; }
+.jl-list h2 { font-size: 1.5rem; }
+.cards { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; border-top: 2px solid var(--ink); }
+.card a { display: block; padding: 28px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.card h3 { margin: 14px 0 10px; font-size: 1.5rem; letter-spacing: -0.02em; }
+.card a:hover h3 { color: var(--bronze); }
+.card p { color: var(--ink-soft); }
+.card .card__date { margin-top: 12px; }
+.jl-follow { background: var(--mist); padding: 48px 0; }
+.jl-follow p + p { margin-top: 12px; }
+@media (max-width: 960px) {
+  .more__list, .cards { grid-template-columns: 1fr; }
+  .comment { padding: 24px; }
+}
