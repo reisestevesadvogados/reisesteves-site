@@ -197,3 +197,4 @@ img { max-width: 100%; height: auto; display: block; }
   .letter__img { transform: none; max-width: 420px; }
 }
 @media (max-width: 560px) { .steps__list { grid-template-columns: 1fr; } }
+.contact__label { display: block; font: 600 .875rem var(--display); color: var(--ink-soft); margin-bottom: 2px; }
