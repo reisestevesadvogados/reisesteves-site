@@ -1,2 +1,4 @@
 # reisesteves-site
-Site reisesteves.com.br e blog JUSLETTER (blog.reisesteves.com.br)
+
+Site institucional reisesteves.com.br (HTML e CSS estáticos, sem etapa de build).
+O blog JUSLETTER (blog.reisesteves.com.br) será adicionado neste repositório.
