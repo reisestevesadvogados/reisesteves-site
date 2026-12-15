@@ -299,3 +299,9 @@ img { max-width: 100%; height: auto; display: block; }
   .more__list, .cards { grid-template-columns: 1fr; }
   .comment { padding: 24px; }
 }
+.post__cover { margin: -32px auto 0; }
+.post__cover img { width: 100%; border-radius: 20px; box-shadow: 0 24px 50px rgba(10,20,38,.18); }
+.card__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; margin-bottom: 18px; }
+.jl-lead__link--img { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; }
+.jl-lead__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px; }
+@media (max-width: 960px) { .jl-lead__link--img { grid-template-columns: 1fr; gap: 20px; } .post__cover { margin-top: -20px; } }

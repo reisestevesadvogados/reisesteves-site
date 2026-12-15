@@ -30,6 +30,10 @@ def parse(path):
     meta['minutes'] = max(1, round(words / 200))
     return meta
 
+def img_for(slug):
+    rel = f'/img/jusletter/{slug}.jpg'
+    return rel if os.path.exists(os.path.join(ROOT, rel.strip('/'))) else None
+
 def data_br(dt):
     return f"{dt.day} de {MESES[dt.month-1]} de {dt.year}"
 
@@ -40,7 +44,7 @@ def chrome():
     footer = idx[idx.index('<footer class="foot">'):idx.index('</footer>') + 9]
     return header, footer
 
-def head(title, desc, url, extra='', robots='index, follow', og_type='website'):
+def head(title, desc, url, extra='', robots='index, follow', og_type='website', image=None):
     return f'''<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -58,6 +62,7 @@ def head(title, desc, url, extra='', robots='index, follow', og_type='website'):
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="pt_BR">
+{(f'<meta property="og:image" content="{SITE}{image}">\n<meta property="og:image:width" content="1600">\n<meta property="og:image:height" content="900">\n<meta name="twitter:card" content="summary_large_image">') if image else ''}
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 {extra}
@@ -71,12 +76,13 @@ AUTHOR = ('Reis Esteves Advogados · Dr. Murilo Carvalho Esteves (OAB/SP 379.705
 
 def render_post(p, header, footer, others, preview=False):
     path = f"/jusletter/previa/{p['slug']}/" if preview else f"/jusletter/{p['slug']}/"
+    img = img_for(p['slug'])
     url = SITE + path
     body = markdown.markdown(p['body_md'], extensions=['extra', 'sane_lists'])
     body = body.replace('<blockquote>', '<aside class="comment">').replace('</blockquote>', '</aside>')
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": p['title'],
           "description": p['summary'], "datePublished": p['dt'].isoformat(), "dateModified": p['dt'].isoformat(),
-          "inLanguage": "pt-BR", "mainEntityOfPage": url, "articleSection": p['category'],
+          "inLanguage": "pt-BR", "mainEntityOfPage": url, **({"image": SITE + img} if img else {}), "articleSection": p['category'],
           "author": [{"@type": "Person", "name": "Murilo Carvalho Esteves"},
                      {"@type": "Person", "name": "Guilherme Weckwerth dos Reis Moraes"}],
           "publisher": {"@type": "LegalService", "name": "Reis Esteves Advogados", "url": SITE + '/'}}
@@ -87,7 +93,7 @@ def render_post(p, header, footer, others, preview=False):
     wa = WA + 'Ol%C3%A1%2C%20li%20um%20artigo%20do%20JUSLETTER%20e%20gostaria%20de%20falar%20com%20um%20advogado.'
     return head(f"{p['title']} | JUSLETTER", p['summary'], url,
                 f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>',
-                robots='noindex, nofollow' if preview else 'index, follow, max-image-preview:large', og_type='article') + f'''{banner}{header}
+                robots='noindex, nofollow' if preview else 'index, follow, max-image-preview:large', og_type='article', image=img) + f'''{banner}{header}
 <main id="conteudo">
   <article class="post">
     <header class="post__head">
@@ -98,6 +104,7 @@ def render_post(p, header, footer, others, preview=False):
         <p class="post__byline"><time datetime="{p['dt'].isoformat()}">{data_br(p['dt'])}</time> · {p['minutes']} min de leitura</p>
       </div>
     </header>
+    {f'<figure class="post__cover wrap post__wrap"><img src="{img}" width="1600" height="900" alt="{html.escape(p["title"])}"></figure>' if img else ''}
     <div class="wrap post__wrap post__body">
       {body}
       <section class="post__sources"><h2>Fontes</h2><ul>{srcs}</ul></section>
@@ -119,7 +126,7 @@ def render_post(p, header, footer, others, preview=False):
 
 def render_index(posts, header, footer):
     lead, rest = posts[0], posts[1:]
-    cards = ''.join(f'''<li class="card"><a href="/jusletter/{p['slug']}/"><p class="card__meta"><span>{html.escape(p['category'])}</span><span>{html.escape(p['type'])}</span></p><h3>{html.escape(p['title'])}</h3><p>{html.escape(p['summary'])}</p><p class="card__date"><time datetime="{p['dt'].isoformat()}">{data_br(p['dt'])}</time> · {p['minutes']} min</p></a></li>''' for p in rest)
+    cards = ''.join(f'''<li class="card"><a href="/jusletter/{p['slug']}/">{('<img class="card__img" src="' + img_for(p['slug']) + '" width="1600" height="900" loading="lazy" alt="">') if img_for(p['slug']) else ''}<p class="card__meta"><span>{html.escape(p['category'])}</span><span>{html.escape(p['type'])}</span></p><h3>{html.escape(p['title'])}</h3><p>{html.escape(p['summary'])}</p><p class="card__date"><time datetime="{p['dt'].isoformat()}">{data_br(p['dt'])}</time> · {p['minutes']} min</p></a></li>''' for p in rest)
     cats = sorted({p['category'] for p in posts})
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "JUSLETTER", "url": SITE + '/jusletter/',
           "publisher": {"@type": "LegalService", "name": "Reis Esteves Advogados"}}
@@ -136,12 +143,12 @@ def render_index(posts, header, footer):
   </section>
   <section class="jl-lead">
     <div class="wrap">
-      <a href="/jusletter/{lead['slug']}/" class="jl-lead__link">
+      <a href="/jusletter/{lead['slug']}/" class="jl-lead__link{' jl-lead__link--img' if img_for(lead['slug']) else ''}">{('<img class="jl-lead__img" src="' + img_for(lead['slug']) + '" width="1600" height="900" alt="">') if img_for(lead['slug']) else ''}<div>
         <p class="card__meta"><span>{html.escape(lead['category'])}</span><span>{html.escape(lead['type'])}</span></p>
         <h2>{html.escape(lead['title'])}</h2>
         <p>{html.escape(lead['summary'])}</p>
         <p class="card__date"><time datetime="{lead['dt'].isoformat()}">{data_br(lead['dt'])}</time> · {lead['minutes']} min</p>
-      </a>
+      </div></a>
     </div>
   </section>
   {'<section class="jl-list"><div class="wrap"><h2>Últimas</h2><ul class="cards">' + cards + '</ul></div></section>' if cards else ''}
