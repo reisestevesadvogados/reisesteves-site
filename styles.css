@@ -147,3 +147,33 @@ a { color: inherit; }
   .clinics__list { grid-template-columns: 1fr; }
   .areas, .clinics, .letter, .partners, .contact { padding: 72px 0; }
 }
+
+/* Jurídico 360° */
+.full { padding: 104px 0; border-top: 1px solid var(--line); }
+.full__top { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; }
+.full__name { font-size: 1.25rem; font-weight: 600; color: var(--bronze); letter-spacing: 0; }
+.full__quote { margin-top: 20px; font: 700 clamp(2rem, 4vw, 3.25rem)/1.1 var(--display); letter-spacing: -0.025em; max-width: 20ch; }
+.full__lead { margin-top: 28px; max-width: 54ch; font-size: 1.125rem; color: var(--ink-soft); }
+.ring { width: 100%; height: auto; }
+.ring__labels { font: 600 21px var(--display); }
+.ring__center { font: 700 27px var(--display); fill: var(--ink); }
+.full__sub { margin-top: 88px; font-size: 1.75rem; }
+.imagine { margin: 28px 0 0; border-top: 2px solid var(--ink); }
+.imagine > div { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.imagine dt { font: 600 1.25rem/1.3 var(--display); }
+.imagine dd { margin: 0; color: var(--ink-soft); font-size: 1.0625rem; max-width: 56ch; }
+.gains { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.gains strong { display: block; font: 700 1.5rem var(--display); border-top: 3px solid var(--bronze); padding-top: 16px; }
+.gains span { display: block; margin-top: 10px; color: var(--ink-soft); }
+.full__close { margin-top: 96px; text-align: center; }
+.loop { font: 700 clamp(2.25rem, 5.5vw, 4.25rem)/1.08 var(--display); letter-spacing: -0.03em; }
+.full__note { margin: 24px auto 36px; max-width: 50ch; color: var(--ink-soft); font-size: 1.125rem; }
+
+@media (max-width: 900px) {
+  .full { padding: 72px 0; }
+  .full__top, .imagine > div, .gains { grid-template-columns: 1fr; }
+  .imagine > div { gap: 8px; }
+  .gains { gap: 32px; }
+  .full__sub { margin-top: 64px; }
+  .full__close { margin-top: 72px; }
+}
