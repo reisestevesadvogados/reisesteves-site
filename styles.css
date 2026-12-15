@@ -377,3 +377,18 @@ img { max-width: 100%; height: auto; display: block; }
   .mj-triage, .mj-calc { padding: 22px; }
   .mj-areas, .mj-sim, .mj-steps { padding: 64px 0; }
 }
+.mj-revs { background: var(--mist); padding: 88px 0; }
+.mj-revs h2 { font: 800 clamp(2rem, 3.6vw, 3rem)/1.06 var(--display); letter-spacing: -0.03em; }
+.mj-revs__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 32px; }
+.mj-revs__score { font: 600 1rem var(--display); color: var(--ink-soft); }
+.mj-revs__score b { font-size: 2rem; color: var(--ink); margin-right: 4px; }
+.mj-revs__score span { color: var(--bronze); margin-right: 8px; }
+.mj-revs__score a, .mj-revs .mj-small a { color: var(--ink); text-underline-offset: 4px; text-decoration-color: var(--bronze); }
+.mj-revs__grid { margin: 36px 0 22px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.mj-rev { margin: 0; background: #fff; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.mj-rev__stars { color: var(--bronze); letter-spacing: 2px; }
+.mj-rev blockquote { margin: 0; font-size: 1.02rem; }
+.mj-rev figcaption { margin-top: auto; font: 700 .95rem var(--display); }
+.mj-rev figcaption span { font-weight: 500; color: var(--ink-soft); }
+@media (max-width: 980px) { .mj-revs__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .mj-revs__grid { grid-template-columns: minmax(0, 1fr); } .mj-revs { padding: 64px 0; } }
