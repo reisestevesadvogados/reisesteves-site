@@ -5,7 +5,7 @@ date: 2026-12-15
 time: 12:30
 category: Golpes digitais
 type: Guia
-status: rascunho
+status: publicado
 summary: Desde fevereiro, o Mecanismo Especial de Devolução do Pix consegue seguir o dinheiro por várias contas. Veja o que fazer nas primeiras horas, o que o MED não cobre e quando vale buscar a Justiça.
 sources: Agência Brasil|https://agenciabrasil.ebc.com.br/economia/noticia/2026-02/novas-regras-de-seguranca-do-pix-entram-em-vigor-veja-mudancas; SBT News|https://sbtnews.sbt.com.br/noticia/economia/pix-tera-novas-regras-para-proteger-vitimas-de-golpes-veja-quais; Canaltech|https://canaltech.com.br/mercado/pix-mais-seguro-nova-regra-de-reembolso-vira-obrigatoria-em-fevereiro/; O Povo|https://www.opovo.com.br/noticias/economia/2026/09/01/nova-regra-do-pix-amplia-prazo-para-contestar-golpe.html
 ---

@@ -188,6 +188,10 @@ def main():
         write('/jusletter/', render_index(pub, header, footer))
         write('/jusletter/feed.xml', render_feed(pub))
     update_sitemap(pub)
+    hp = os.path.join(ROOT, 'index.html'); h = open(hp, encoding='utf-8').read()
+    latest = ''.join(f'<li><a href="/jusletter/{p["slug"]}/">{html.escape(p["title"])}</a></li>' for p in pub[:4])
+    h = re.sub(r'<!--JL-LATEST-->.*?<!--/JL-LATEST-->', '<!--JL-LATEST-->' + latest + '<!--/JL-LATEST-->', h, flags=re.S)
+    open(hp, 'w', encoding='utf-8').write(h)
     print(f'publicados: {len(pub)}  rascunhos: {len(drafts)}')
     for p in drafts:
         print(f'  prévia: {SITE}/jusletter/previa/{p["slug"]}/')

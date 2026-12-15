@@ -5,7 +5,7 @@ date: 2026-12-15
 time: 19:30
 category: Crianças e adolescentes online
 type: Análise
-status: rascunho
+status: publicado
 summary: Em vigor desde março, o Estatuto Digital da Criança e do Adolescente entra na fase de fiscalização com sanções. Veja o que as plataformas já mudaram, o que vem pela frente e os pontos que ainda dividem especialistas.
 sources: Migalhas|https://www.migalhas.com.br/depeso/459195/efeitos-praticos-do-eca-digital; TJRJ|https://www.tjrj.jus.br/web/portal-conhecimento/noticias/noticia/-/visualizar-conteudo/5736540/405705378; Lefosse|https://lefosse.com/newsletter/telecomunicacoes-tecnologia-ia-e-infraestruturas-criticas-outubro-e-novembro-2026/; Lex Legal|https://lexlegal.com.br/tudo-sobre/direito-digital/
 ---

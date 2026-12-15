@@ -5,7 +5,7 @@ date: 2026-12-15
 time: 08:00
 category: Big techs e regulação
 type: Nota
-status: rascunho
+status: publicado
 summary: A Câmara aprovou o projeto que dá ao Cade uma superintendência só para mercados digitais. Lojistas, criadores e pequenas empresas que dependem das grandes plataformas estão entre os mais afetados, para o bem e para o mal.
 sources: Agência Brasil (via CUT)|https://www.cut.org.br/noticias/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais-9b1d/amp; Tecnoblog|https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais/; O Povo|https://mais.opovo.com.br/jornal/economia/2026/12/03/camara-rejeita-destaques-e-conclui-votacao-de-pl-das-big-techs.html; Agência Câmara|https://www.camara.leg.br/noticias/1271941-governo-defende-regulacao-cirurgica-de-plataformas
 ---
