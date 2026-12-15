@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /jusletter/previa/
+Disallow: /img/redes/
 
 Sitemap: https://reisesteves.com.br/sitemap.xml
