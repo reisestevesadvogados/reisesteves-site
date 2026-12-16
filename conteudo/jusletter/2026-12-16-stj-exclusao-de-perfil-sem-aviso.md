@@ -2,7 +2,7 @@
 title: STJ: plataforma não pode apagar seu perfil sem aviso, sem motivo e sem chance de defesa
 slug: stj-exclusao-de-perfil-sem-aviso
 date: 2026-12-16
-time: 15:00
+time: 19:30
 category: Criadores de conteúdo
 type: Notícia
 status: rascunho

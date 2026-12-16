@@ -1,7 +1,7 @@
 ---
 title: Seus dados estavam na Gol? O risco agora é o golpe que vem depois do vazamento
 slug: vazamento-de-dados-gol-o-que-fazer
-date: 2026-12-16
+date: 2026-12-17
 time: 11:00
 category: Proteção de dados
 type: Notícia
@@ -9,7 +9,7 @@ status: rascunho
 summary: A Gol confirmou que terceiros acessaram nome, CPF, contatos e dados de reservas de clientes. Senhas e cartões não teriam sido afetados, mas dados de viagem são matéria-prima para golpes convincentes. Veja o que fazer e o que a LGPD prevê.
 sources: Agenda do Poder|https://agendadopoder.com.br/gol-confirma-vazamento-de-dados-de-passageiros-e-alerta-para-risco-de-golpes/; Guia de TI|https://guiadeti.com.br/noticias/gol-confirma-acesso-nao-autorizado-exposicao-dados-clientes; Planalto (Lei 13.709/2018 – LGPD)|https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 ---
-A Gol confirmou na terça-feira (15) que identificou, em 10 de dezembro, um acesso não autorizado a um de seus ambientes tecnológicos. Segundo a companhia, terceiros puderam consultar dados pessoais de clientes e informações de reservas. O número de pessoas afetadas não foi divulgado.
+A Gol confirmou nesta semana que identificou, em 10 de dezembro, um acesso não autorizado a um de seus ambientes tecnológicos. Segundo a companhia, terceiros puderam consultar dados pessoais de clientes e informações de reservas. O número de pessoas afetadas não foi divulgado.
 
 ## Quais dados foram expostos
 

@@ -1,8 +1,8 @@
 ---
 title: Emenda 143: o que mudou para quem pede benefício do INSS na Justiça
 slug: emenda-143-acoes-contra-o-inss
-date: 2026-12-16
-time: 19:30
+date: 2026-12-17
+time: 15:00
 category: Direito previdenciário
 type: Notícia
 status: rascunho
