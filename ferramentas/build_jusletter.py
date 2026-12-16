@@ -34,6 +34,19 @@ def img_for(slug):
     rel = f'/img/jusletter/{slug}.jpg'
     return rel if os.path.exists(os.path.join(ROOT, rel.strip('/'))) else None
 
+def thumb_for(slug):
+    """Miniatura 720x405 em WebP para cards (gerada a partir da capa, se faltar)."""
+    src = img_for(slug)
+    if not src:
+        return None
+    rel = f'/img/jusletter/thumb/{slug}.webp'
+    full = os.path.join(ROOT, rel.strip('/'))
+    if not os.path.exists(full) or os.path.getmtime(full) < os.path.getmtime(os.path.join(ROOT, src.strip('/'))):
+        from PIL import Image
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        Image.open(os.path.join(ROOT, src.strip('/'))).convert('RGB').resize((720, 405), Image.LANCZOS).save(full, quality=78, method=6)
+    return rel
+
 def data_br(dt):
     return f"{dt.day} de {MESES[dt.month-1]} de {dt.year}"
 
@@ -126,7 +139,7 @@ def render_post(p, header, footer, others, preview=False):
 
 def render_index(posts, header, footer):
     lead, rest = posts[0], posts[1:]
-    cards = ''.join(f'''<li class="card"><a href="/jusletter/{p['slug']}/">{('<img class="card__img" src="' + img_for(p['slug']) + '" width="1600" height="900" loading="lazy" alt="">') if img_for(p['slug']) else ''}<p class="card__meta"><span>{html.escape(p['category'])}</span><span>{html.escape(p['type'])}</span></p><h3>{html.escape(p['title'])}</h3><p>{html.escape(p['summary'])}</p><p class="card__date"><time datetime="{p['dt'].isoformat()}">{data_br(p['dt'])}</time> · {p['minutes']} min</p></a></li>''' for p in rest)
+    cards = ''.join(f'''<li class="card"><a href="/jusletter/{p['slug']}/">{('<img class="card__img" src="' + thumb_for(p['slug']) + '" width="720" height="405" loading="lazy" decoding="async" alt="">') if img_for(p['slug']) else ''}<p class="card__meta"><span>{html.escape(p['category'])}</span><span>{html.escape(p['type'])}</span></p><h3>{html.escape(p['title'])}</h3><p>{html.escape(p['summary'])}</p><p class="card__date"><time datetime="{p['dt'].isoformat()}">{data_br(p['dt'])}</time> · {p['minutes']} min</p></a></li>''' for p in rest)
     cats = sorted({p['category'] for p in posts})
     ld = {"@context": "https://schema.org", "@type": "Blog", "name": "JUSLETTER", "url": SITE + '/jusletter/',
           "publisher": {"@type": "LegalService", "name": "Reis Esteves Advogados"}}
@@ -143,7 +156,7 @@ def render_index(posts, header, footer):
   </section>
   <section class="jl-lead">
     <div class="wrap">
-      <a href="/jusletter/{lead['slug']}/" class="jl-lead__link{' jl-lead__link--img' if img_for(lead['slug']) else ''}">{('<img class="jl-lead__img" src="' + img_for(lead['slug']) + '" width="1600" height="900" alt="">') if img_for(lead['slug']) else ''}<div>
+      <a href="/jusletter/{lead['slug']}/" class="jl-lead__link{' jl-lead__link--img' if img_for(lead['slug']) else ''}">{('<img class="jl-lead__img" src="' + img_for(lead['slug']) + '" width="1600" height="900" fetchpriority="high" alt="">') if img_for(lead['slug']) else ''}<div>
         <p class="card__meta"><span>{html.escape(lead['category'])}</span><span>{html.escape(lead['type'])}</span></p>
         <h2>{html.escape(lead['title'])}</h2>
         <p>{html.escape(lead['summary'])}</p>
@@ -196,7 +209,7 @@ def main():
         write('/jusletter/feed.xml', render_feed(pub))
     update_sitemap(pub)
     hp = os.path.join(ROOT, 'index.html'); h = open(hp, encoding='utf-8').read()
-    latest = ''.join(f'<li><a href="/jusletter/{p["slug"]}/">{html.escape(p["title"])}</a></li>' for p in pub[:4])
+    latest = ''.join(f'<li class="hl"><a href="/jusletter/{p["slug"]}/">' + (f'<img src="{thumb_for(p["slug"])}" width="720" height="405" loading="lazy" decoding="async" alt="">' if img_for(p['slug']) else '') + f'<span class="hl__meta">{html.escape(p["category"])} · {data_br(p["dt"])}</span><strong>{html.escape(p["title"])}</strong></a></li>' for p in pub[:3])
     h = re.sub(r'<!--JL-LATEST-->.*?<!--/JL-LATEST-->', '<!--JL-LATEST-->' + latest + '<!--/JL-LATEST-->', h, flags=re.S)
     open(hp, 'w', encoding='utf-8').write(h)
     print(f'publicados: {len(pub)}  rascunhos: {len(drafts)}')
