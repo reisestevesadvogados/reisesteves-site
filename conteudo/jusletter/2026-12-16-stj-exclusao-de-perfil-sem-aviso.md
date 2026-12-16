@@ -5,7 +5,7 @@ date: 2026-12-16
 time: 19:30
 category: Criadores de conteúdo
 type: Notícia
-status: rascunho
+status: publicado
 summary: A Terceira Turma do STJ decidiu que excluir um canal sem motivação, notificação e direito de defesa é ato ilícito, e que cabe à plataforma provar o motivo da exclusão. A decisão saiu no Informativo 913.
 sources: Damásio Jurisprudência (Informativo STJ 913)|https://juris.damasio.com.br/jurisprudencia/julgado/913/desplataformizacao; JuriNews|https://jurinews.com.br/destaque-nacional/stj-veda-exclusao-de-perfil-sem-prova-de-ilicitude-pelo-youtube
 ---

@@ -5,7 +5,7 @@ date: 2026-12-16
 time: 15:00
 category: Crianças e adolescentes online
 type: Notícia
-status: rascunho
+status: publicado
 summary: A Meta começou a notificar perfis que exibem crianças e adolescentes com ganho econômico, dando 20 dias para apresentar alvará judicial, sob risco de bloqueio da conta no Brasil. Veja quem é alcançado, o que fazer e por que o prazo preocupa.
 sources: A Gazeta|https://www.agazeta.com.br/brasil/meta-cobra-alvara-judicial-de-pais-para-exibir-criancas-e-adolescentes-em-perfis-entenda-1226; O Tempo|https://www.otempo.com.br/brasil/2026/12/13/meta-exige-alvara-judicial-de-influenciadores-que-publicam-fotos-de-criancas; Diário do Nordeste|https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/meta-notifica-perfis-no-brasil-e-exige-alvara-judicial-para-postar-criancas-nas-redes-sociais-1.3811669
 ---

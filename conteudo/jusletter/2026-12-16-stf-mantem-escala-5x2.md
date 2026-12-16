@@ -5,7 +5,7 @@ date: 2026-12-16
 time: 11:00
 category: Direito trabalhista
 type: Notícia
-status: rascunho
+status: publicado
 summary: Por 8 votos a 2, o Supremo rejeitou o pedido de adiamento e manteve a nova jornada valendo desde 16 de dezembro. A maioria permitiu cumprir as 42 horas semanais distribuindo as horas pelos cinco dias, com jornadas de até 8h24, ou por negociação coletiva.
 sources: Agência Brasil|https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra; CNN Brasil|https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/; Correio|https://www.correio24horas.com.br/brasil/stf-deve-concluir-nesta-terca-15-julgamento-sobre-inicio-da-escala-5x2-placar-esta-em-4-a-0-1226
 ---
