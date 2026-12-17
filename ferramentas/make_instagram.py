@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""Gera a arte do Instagram de cada post do JUSLETTER em img/redes/jusletter/<slug>.jpg.
+
+Padrão aprovado pelo Dr. Murilo (referência: post da taxação das Big Techs):
+- 1080x1350 (4:5, formato padrão do feed);
+- foto real de img/fontes/ ocupando a arte inteira (nunca imagem de IA);
+- título em branco, Inter Display SemiBold, no alto à esquerda, com subtítulo em Regular;
+- selo de duas linhas no canto superior direito (JUSLETTER | categoria);
+- logo branco sem fundo centralizado embaixo e OABs dos sócios.
+
+Campos opcionais no front matter do post:
+  ig_title  título curto da arte (padrão: title)
+  ig_sub    subtítulo da arte (padrão: primeira frase do summary)
+  ig_focus  recorte vertical da foto, de 0 (topo) a 1 (base); padrão 0.5
+A foto vem de ferramentas/imagens.json; sem mapeamento, usa FOTO_PADRAO.
+
+Uso: python3 ferramentas/make_instagram.py [slug ...]   (sem slug: gera todos)
+"""
+import glob, json, os, re, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'ferramentas'))
+import build_jusletter as b
+
+W, H, M = 1080, 1350, 84
+FOTO_PADRAO = 'mf-equiparacao'
+INTER = '/usr/share/fonts/opentype/inter/'
+BRICOLAGE = os.path.join(ROOT, 'ferramentas/marca/bricolage.ttf')
+OAB = 'Dr. Murilo Carvalho Esteves, OAB/SP 379.705  |  Dr. Guilherme Weckwerth dos Reis Moraes, OAB/SP 353.092'
+
+def f(name, size):
+    p = INTER + f'InterDisplay-{name}.otf'
+    return ImageFont.truetype(p if os.path.exists(p) else BRICOLAGE, size)
+
+_lg = Image.open(os.path.join(ROOT, 'ferramentas/marca/logo-claro.png')).convert('RGBA')
+LOGO = Image.new('RGBA', _lg.size, (255, 255, 255, 255)); LOGO.putalpha(_lg.getchannel('A'))
+
+def wrap(d, text, font, maxw):
+    out, cur = [], ''
+    for w in text.split():
+        t = (cur + ' ' + w).strip()
+        if d.textlength(t, font=font) <= maxw: cur = t
+        else: out.append(cur); cur = w
+    out.append(cur)
+    return out
+
+def photo(path, focus=0.5):
+    src = Image.open(path).convert('RGB')
+    s = max(W / src.width, H / src.height)
+    src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
+    l = (src.width - W) // 2; t = int((src.height - H) * focus)
+    im = src.crop((l, t, l + W, t + H))
+    im = ImageEnhance.Contrast(im).enhance(1.06); im = ImageEnhance.Color(im).enhance(1.05)
+    return im.convert('RGBA')
+
+def shade(im, top=.66, bottom=.5, reach=760):
+    g = Image.new('L', (W, H)); d = ImageDraw.Draw(g)
+    for y in range(H):
+        a = max(0, top * (1 - (y / reach) ** 1.6)) + max(0, bottom * (y - 950) / 400)
+        d.line([(0, y), (W, y)], fill=int(255 * min(a, .92)))
+    sh = Image.new('RGBA', (W, H), (6, 12, 24, 255)); sh.putalpha(g)
+    im.alpha_composite(sh)
+
+def tag(d, lines):
+    ft = f('Medium', 19); tr = 4.2
+    for i, t in enumerate(lines):
+        chars = list(t); ws = [d.textlength(c, font=ft) for c in chars]
+        cx = W - M - (sum(ws) + tr * (len(chars) - 1))
+        for c, w in zip(chars, ws):
+            d.text((cx, M - 10 + i * 28), c, font=ft, fill=(255, 255, 255, 235)); cx += w + tr
+
+def first_sentence(s, maxlen=110):
+    s = re.split(r'(?<=[.!?])\s', s.strip())[0]
+    return s if len(s) <= maxlen else s[:maxlen].rsplit(' ', 1)[0] + '…'
+
+def arte(p, foto, out):
+    im = photo(foto, float(p.get('ig_focus', .5)))
+    title = p.get('ig_title') or p['title']
+    sub = p.get('ig_sub') or first_sentence(p.get('summary', ''))
+    d0 = ImageDraw.Draw(im)
+    size = 92
+    while True:
+        ft = f('SemiBold', size); tl = wrap(d0, title, ft, W - 2 * M - 40)
+        if len(tl) <= 4 or size <= 64: break
+        size -= 6
+    fs = f('Regular', 36); sl = wrap(d0, sub, fs, 800)
+    lh = int(size * 1.09)
+    reach = 180 + len(tl) * lh + 26 + len(sl) * 48 + 220
+    shade(im, reach=max(640, reach))
+    def texts(d, col=None):
+        y = 180
+        for ln in tl: d.text((M - 4, y), ln, font=ft, fill=col or 'white'); y += lh
+        y += 26
+        for ln in sl: d.text((M, y), ln, font=fs, fill=col or (255, 255, 255, 240)); y += 48
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); texts(ImageDraw.Draw(sh), (0, 0, 0, 150))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(im)
+    tag(d, ['JUSLETTER', p.get('category', '').upper()])
+    texts(d)
+    lg = LOGO.resize((250, round(LOGO.height * 250 / LOGO.width)), Image.LANCZOS)
+    im.alpha_composite(lg, ((W - lg.width) // 2, H - lg.height - 70))
+    d.text((W // 2, H - 52), OAB, font=f('Regular', 17), fill=(255, 255, 255, 150), anchor='mt')
+    im.convert('RGB').save(out, quality=92, optimize=True, progressive=True)
+
+def main():
+    want = set(sys.argv[1:])
+    mapping = json.load(open(os.path.join(ROOT, 'ferramentas/imagens.json'), encoding='utf-8'))
+    out = os.path.join(ROOT, 'img/redes/jusletter'); os.makedirs(out, exist_ok=True)
+    n = 0
+    for fp in sorted(glob.glob(os.path.join(ROOT, 'conteudo/jusletter/*.md'))):
+        p = b.parse(fp)
+        if want and p['slug'] not in want: continue
+        nome = mapping.get(p['slug']) or FOTO_PADRAO
+        foto = os.path.join(ROOT, 'img/fontes', f'{nome}.jpg')
+        if not os.path.exists(foto): foto = os.path.join(ROOT, 'img/fontes', f'{FOTO_PADRAO}.jpg')
+        arte(p, foto, os.path.join(out, f"{p['slug']}.jpg")); n += 1
+    print('artes instagram:', n)
+
+if __name__ == '__main__':
+    main()

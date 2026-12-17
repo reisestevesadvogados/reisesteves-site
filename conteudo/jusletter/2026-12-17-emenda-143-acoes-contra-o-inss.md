@@ -7,6 +7,8 @@ category: Direito previdenciário
 type: Notícia
 status: rascunho
 summary: Em vigor desde 13 de dezembro, a Emenda Constitucional 143 liga o início do pagamento à data do pedido no INSS, aproxima a perícia judicial da administrativa e pode suspender processos para reanálise. Parte das regras ainda depende de lei e há ação da OAB no STF.
+ig_title: Emenda 143: o INSS na Justiça mudou.
+ig_sub: O que muda para quem pede aposentadoria, auxílio ou BPC.
 sources: Planalto (Emenda Constitucional 143/2026)|https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm; Gazeta de São Paulo|https://www.gazetasp.com.br/economia/inss-tera-novas-regras-para-conceder-beneficios-apos-decisao-judicial-entenda-o-que-muda-para-quem-pede-bpc-e-aposentadoria/; MVA Direito Previdenciário|https://www.mvadireitoprevidenciario.com.br/pec-26-emenda-143-inss/
 ---
 Promulgada pelo Congresso em 11 de dezembro e publicada em edição extra do Diário Oficial no dia 13, a **Emenda Constitucional 143/2026** acrescentou novos parágrafos ao artigo 195 da Constituição. Eles mudam a forma como benefícios previdenciários e assistenciais, como aposentadorias, auxílios e o BPC, são concedidos quando o caso chega à Justiça. A emenda entrou em vigor na data da publicação.

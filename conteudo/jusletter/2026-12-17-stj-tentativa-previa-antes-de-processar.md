@@ -7,6 +7,8 @@ category: Direito do consumidor
 type: Notícia
 status: rascunho
 summary: O STJ começou a julgar o Tema 1.396, que define se o consumidor precisa tentar resolver o problema com a empresa antes de ir à Justiça. O relator votou pela exigência, com exceções, e um pedido de vista suspendeu o julgamento.
+ig_title: Reclamar no SAC antes de processar?
+ig_sub: O STJ começou a decidir. Veja o que está em jogo.
 sources: Consumidor Moderno|https://consumidormoderno.com.br/tema-repetitivo-1396-stj-adia-decisao/; Correio da Manhã|https://www.correiodamanha.com.br/economia/justica/2026/12/341689-stj-vai-definir-se-consumidor-deve-tentar-acordo-antes-de-ir-a-justica.html; STJ (audiência pública do Tema 1.396)|https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/27052026-interesse-de-agir-em-acoes-de-consumo-segunda-parte-da-audiencia-debate-mecanismos-extrajudiciais.aspx
 ---
 Cobrança indevida, produto que não chegou, serviço cancelado sem explicação: antes de entrar com uma ação, o consumidor vai precisar provar que tentou resolver com a empresa? O Superior Tribunal de Justiça começou a responder a essa pergunta nesta quarta-feira (16), no julgamento do **Tema Repetitivo 1.396**.
