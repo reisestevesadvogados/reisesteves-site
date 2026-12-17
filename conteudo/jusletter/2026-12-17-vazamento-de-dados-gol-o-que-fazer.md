@@ -5,7 +5,7 @@ date: 2026-12-17
 time: 11:00
 category: Proteção de dados
 type: Notícia
-status: rascunho
+status: publicado
 summary: A Gol confirmou que terceiros acessaram nome, CPF, contatos e dados de reservas de clientes. Senhas e cartões não teriam sido afetados, mas dados de viagem são matéria-prima para golpes convincentes. Veja o que fazer e o que a LGPD prevê.
 ig_title: Seus dados estavam na Gol?
 ig_sub: O risco agora é o golpe que vem depois do vazamento.

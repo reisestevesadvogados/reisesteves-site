@@ -5,7 +5,7 @@ date: 2026-12-17
 time: 15:00
 category: Direito previdenciário
 type: Notícia
-status: rascunho
+status: publicado
 summary: Em vigor desde 13 de dezembro, a Emenda Constitucional 143 liga o início do pagamento à data do pedido no INSS, aproxima a perícia judicial da administrativa e pode suspender processos para reanálise. Parte das regras ainda depende de lei e há ação da OAB no STF.
 ig_title: Emenda 143: o INSS na Justiça mudou.
 ig_sub: O que muda para quem pede aposentadoria, auxílio ou BPC.

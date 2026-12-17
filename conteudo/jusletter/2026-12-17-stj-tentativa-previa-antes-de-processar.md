@@ -5,7 +5,7 @@ date: 2026-12-17
 time: 19:30
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: O STJ começou a julgar o Tema 1.396, que define se o consumidor precisa tentar resolver o problema com a empresa antes de ir à Justiça. O relator votou pela exigência, com exceções, e um pedido de vista suspendeu o julgamento.
 ig_title: Reclamar no SAC antes de processar?
 ig_sub: O STJ começou a decidir. Veja o que está em jogo.
