@@ -5,7 +5,7 @@ date: 2026-12-18
 time: 19:30
 category: Crianças e adolescentes online
 type: Notícia
-status: rascunho
+status: publicado
 summary: A Comissão Europeia aplicou ao TikTok a primeira multa da história por design viciante, com base na Lei de Serviços Digitais. No Brasil, o ECA Digital já trata do tema para crianças e adolescentes, e a ANPD prevê sanções a partir de 2027.
 ig_title: Europa multa TikTok por design viciante
 ig_sub: € 1,91 bilhão e um recado que também chega ao Brasil

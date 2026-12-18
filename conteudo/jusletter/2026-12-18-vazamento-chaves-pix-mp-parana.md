@@ -5,7 +5,7 @@ date: 2026-12-18
 time: 15:00
 category: Golpes digitais e Pix
 type: Notícia
-status: rascunho
+status: publicado
 summary: O Banco Central comunicou acesso indevido a dados cadastrais ligados a 530 chaves Pix em um sistema do Ministério Público do Paraná. Senhas e saldos não foram expostos, mas os dados podem servir de isca para golpes.
 ig_title: Vazaram dados de chaves Pix
 ig_sub: O que foi exposto no MP do Paraná e como evitar o golpe que vem depois

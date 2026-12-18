@@ -5,7 +5,7 @@ date: 2026-12-18
 time: 11:00
 category: Big techs e regulação
 type: Notícia
-status: rascunho
+status: publicado
 summary: A organização CTRL+Z pediu à Secretaria Nacional do Consumidor que impeça a Meta de exibir o agente de IA Muse a quem não o solicitou no WhatsApp e no Instagram. A entidade aponta serviço não solicitado, venda casada e dificuldade para apagar os dados.
 ig_title: Muse no seu WhatsApp sem você pedir?
 ig_sub: A Meta foi denunciada à Senacon. Entenda o que está em jogo.
