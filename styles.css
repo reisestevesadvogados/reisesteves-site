@@ -267,6 +267,7 @@ img { max-width: 100%; height: auto; display: block; }
 .post__sources ul { list-style: none; padding: 0; margin: 0; font: 400 .9375rem/1.6 var(--display); }
 .post__sources li { margin: 4px 0; }
 .post__author { margin-top: 32px; font: 500 .9375rem/1.6 var(--display); color: var(--ink-soft); }
+.post__area { margin-top: 8px; font: 500 .9375rem/1.6 var(--display); color: var(--ink-soft); }
 .post__cta { margin-top: 40px; padding: 28px 32px; border-radius: 24px; background: var(--mist); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
 .post__cta p { flex: 1 1 100%; margin: 0; }
 .more { background: var(--mist); padding: 72px 0; }

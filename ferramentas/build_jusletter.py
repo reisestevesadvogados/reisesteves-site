@@ -87,6 +87,38 @@ def head(title, desc, url, extra='', robots='index, follow', og_type='website', 
 AUTHOR = ('Reis Esteves Advogados · Dr. Murilo Carvalho Esteves (OAB/SP 379.705) e '
           'Dr. Guilherme Weckwerth dos Reis Moraes (OAB/SP 353.092)')
 
+AREAS = {
+    'Recuperação de contas': ('/recuperacao-de-contas/', 'Recuperação de contas'),
+    'Criadores de conteúdo': ('/criadores-de-conteudo/', 'Criadores de conteúdo'),
+    'Crianças e adolescentes online': ('/criadores-de-conteudo/', 'Criadores de conteúdo'),
+    'E-commerce e marketplaces': ('/ecommerce-e-marketplaces/', 'E-commerce e marketplaces'),
+    'Golpes digitais': ('/direito-digital/', 'Direito digital e golpes'),
+    'Golpes digitais e Pix': ('/direito-digital/', 'Direito digital e golpes'),
+    'Proteção de dados': ('/direito-digital/', 'Direito digital e golpes'),
+    'Big techs e regulação': ('/direito-digital/', 'Direito digital e golpes'),
+    'Empresas e patrimônio': ('/empresas-e-patrimonio/', 'Empresas e patrimônio'),
+    'Direito trabalhista': ('/empresas-e-patrimonio/', 'Empresas e patrimônio'),
+    'Médicos e clínicas': ('/clinicas-medicas/', 'Setor 360° para clínicas médicas'),
+    'Direito do consumidor': ('/outras-areas/', 'Família, consumidor e previdenciário'),
+    'Direito previdenciário': ('/outras-areas/', 'Família, consumidor e previdenciário'),
+    'Responsabilidade civil': ('/outras-areas/', 'Família, consumidor e previdenciário'),
+}
+
+def area_link(cat):
+    a = AREAS.get(cat)
+    return f'<p class="post__area">Saiba como o escritório atua em <a class="link" href="{a[0]}">{html.escape(a[1])}</a>.</p>' if a else ''
+
+def update_llms(posts):
+    path = os.path.join(ROOT, 'llms.txt')
+    t = open(path, encoding='utf-8').read()
+    lst = ''.join(f'- [{p["title"]}]({SITE}/jusletter/{p["slug"]}/): {p["summary"]}\n' for p in posts[:40])
+    block = '<!--JL-LLMS-->\n## Artigos recentes do JUSLETTER\n' + lst + '<!--/JL-LLMS-->'
+    if '<!--JL-LLMS-->' in t:
+        t = re.sub(r'<!--JL-LLMS-->.*?<!--/JL-LLMS-->', lambda m: block, t, flags=re.S)
+    else:
+        t = t.rstrip('\n') + '\n\n' + block + '\n'
+    open(path, 'w', encoding='utf-8').write(t)
+
 def render_post(p, header, footer, others, preview=False):
     path = f"/jusletter/previa/{p['slug']}/" if preview else f"/jusletter/{p['slug']}/"
     img = img_for(p['slug'])
@@ -96,9 +128,9 @@ def render_post(p, header, footer, others, preview=False):
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": p['title'],
           "description": p['summary'], "datePublished": p['dt'].isoformat(), "dateModified": p['dt'].isoformat(),
           "inLanguage": "pt-BR", "mainEntityOfPage": url, **({"image": SITE + img} if img else {}), "articleSection": p['category'],
-          "author": [{"@type": "Person", "name": "Murilo Carvalho Esteves"},
-                     {"@type": "Person", "name": "Guilherme Weckwerth dos Reis Moraes"}],
-          "publisher": {"@type": "LegalService", "name": "Reis Esteves Advogados", "url": SITE + '/'}}
+          "author": [{"@type": "Person", "@id": SITE + "/#murilo-esteves", "name": "Murilo Carvalho Esteves", "jobTitle": "Advogado", "identifier": "OAB/SP 379.705", "url": SITE + "/#socios"},
+                     {"@type": "Person", "@id": SITE + "/#guilherme-moraes", "name": "Guilherme Weckwerth dos Reis Moraes", "jobTitle": "Advogado", "identifier": "OAB/SP 353.092", "url": SITE + "/#socios"}],
+          "publisher": {"@type": "LegalService", "@id": SITE + "/#escritorio", "name": "Reis Esteves Advogados", "url": SITE + '/'}}
     srcs = ''.join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener nofollow">{html.escape(n)}</a></li>' for n, u in p['sources_list'])
     rel = ''.join(f'<li><a href="/jusletter/{o["slug"]}/"><span>{html.escape(o["category"])}</span>{html.escape(o["title"])}</a></li>' for o in others[:3])
     banner = '<div class="draft-banner">Prévia para aprovação. Esta página não aparece no Google nem no JUSLETTER até ser aprovada.</div>' if preview else ''
@@ -122,6 +154,7 @@ def render_post(p, header, footer, others, preview=False):
       {body}
       <section class="post__sources"><h2>Fontes</h2><ul>{srcs}</ul></section>
       <p class="post__author">Por {AUTHOR}.</p>
+      {area_link(p['category'])}
       <div class="post__cta">
         <p><strong>Esse assunto afeta você ou a sua empresa?</strong> Conte o que aconteceu e a equipe indica os próximos passos.</p>
         <a class="btn btn--bronze" href="{wa}" target="_blank" rel="noopener">Fale com um advogado</a>
@@ -208,6 +241,7 @@ def main():
         write('/jusletter/', render_index(pub, header, footer))
         write('/jusletter/feed.xml', render_feed(pub))
     update_sitemap(pub)
+    update_llms(pub)
     hp = os.path.join(ROOT, 'index.html'); h = open(hp, encoding='utf-8').read()
     latest = ''.join(f'<li class="hl"><a href="/jusletter/{p["slug"]}/">' + (f'<img src="{thumb_for(p["slug"])}" width="720" height="405" loading="lazy" decoding="async" alt="">' if img_for(p['slug']) else '') + f'<span class="hl__meta">{html.escape(p["category"])} · {data_br(p["dt"])}</span><strong>{html.escape(p["title"])}</strong></a></li>' for p in pub[:3])
     h = re.sub(r'<!--JL-LATEST-->.*?<!--/JL-LATEST-->', '<!--JL-LATEST-->' + latest + '<!--/JL-LATEST-->', h, flags=re.S)
