@@ -1,0 +1,73 @@
+[
+ {
+  "id": "murilo-esteves",
+  "slug": "murilo-carvalho-esteves",
+  "nome": "Dr. Murilo Carvalho Esteves",
+  "nome_curto": "Dr. Murilo Carvalho Esteves",
+  "oab": "OAB/SP 379.705",
+  "descricao": "Dr. Murilo Carvalho Esteves, advogado e sócio da Reis Esteves Advogados (OAB/SP 379.705), em Bauru/SP. Atuação em direito digital, direito de influência, contratos, bancário, trabalhista, família e consumidor.",
+  "lead": "Advogado e sócio da Reis Esteves Advogados, com atuação em direito digital e direito de influência e longa experiência em contratos, ações bancárias, trabalhistas, de família e do consumidor.",
+  "trajetoria": [
+   "Formado em Direito pela Instituição Toledo de Ensino (ITE), em Bauru/SP, Murilo iniciou a carreira em grandes escritórios com atendimento nacional, atuando para grandes empresas, bancos e multinacionais em contratos, ações bancárias e trabalhistas.",
+   "Na sequência, passou a atuar também em direito de família e do consumidor. Integrou, ao lado de Guilherme, a primeira turma de Direito Digital e Compliance do Brasil e, com longa atuação no ambiente digital, acompanha desde o início a evolução do direito digital e do direito de influência no país.",
+   "Na Reis Esteves, une essa experiência no contencioso tradicional às demandas de criadores de conteúdo, influenciadores e empresas que vivem do digital."
+  ],
+  "formacao": [
+   "Graduação em Direito pela Instituição Toledo de Ensino (ITE), Bauru/SP",
+   "Direito Digital e Compliance (primeira turma do Brasil)"
+  ],
+  "areas": [
+   "Direito digital",
+   "Direito de influência",
+   "Recuperação de contas em redes sociais",
+   "Contratos",
+   "Direito bancário",
+   "Direito do trabalho",
+   "Direito de família",
+   "Direito do consumidor"
+  ],
+  "areas_texto": [
+   "Direito digital e recuperação de contas em redes sociais",
+   "Direito de influência: assessoria para criadores de conteúdo e influenciadores",
+   "Contratos empresariais e com marcas",
+   "Direito bancário",
+   "Direito do trabalho",
+   "Direito de família e do consumidor"
+  ]
+ },
+ {
+  "id": "guilherme-moraes",
+  "slug": "guilherme-weckwerth-dos-reis-moraes",
+  "nome": "Dr. Guilherme Weckwerth dos Reis Moraes",
+  "nome_curto": "Dr. Guilherme Weckwerth dos Reis Moraes",
+  "oab": "OAB/SP 353.092",
+  "descricao": "Dr. Guilherme Weckwerth dos Reis Moraes, advogado e sócio da Reis Esteves Advogados (OAB/SP 353.092), em Bauru/SP. Especialização em contratos e assessoria empresarial para clínicas médicas e geriátricas, logística e transportes.",
+  "lead": "Advogado e sócio da Reis Esteves Advogados, com especialização em contratos e assessoria empresarial e anos de experiência junto a clínicas médicas, clínicas geriátricas e empresas de logística e transportes.",
+  "trajetoria": [
+   "Formado em Direito pela Instituição Toledo de Ensino (ITE), em Bauru/SP, Guilherme é especializado em contratos e assessoria empresarial.",
+   "Ao longo da carreira, assessorou clínicas geriátricas, clínicas médicas e empresas dos ramos de logística e transportes, o que lhe deu ampla vivência no mercado tradicional e na rotina jurídica de empresas.",
+   "Integrou, ao lado de Murilo, a primeira turma de Direito Digital e Compliance do Brasil. Na Reis Esteves, conduz a assessoria jurídica 360° a empresas e ao setor de saúde, integrada à atuação do escritório no ambiente digital."
+  ],
+  "formacao": [
+   "Graduação em Direito pela Instituição Toledo de Ensino (ITE), Bauru/SP",
+   "Especialização em contratos e assessoria empresarial",
+   "Direito Digital e Compliance (primeira turma do Brasil)"
+  ],
+  "areas": [
+   "Contratos",
+   "Assessoria jurídica empresarial",
+   "Direito médico e da saúde",
+   "Clínicas geriátricas",
+   "Logística e transportes",
+   "Direito digital",
+   "Compliance"
+  ],
+  "areas_texto": [
+   "Contratos e assessoria jurídica empresarial 360°",
+   "Médicos, clínicas médicas e clínicas geriátricas",
+   "Empresas de logística e transportes",
+   "Direito digital e compliance",
+   "Empresas e patrimônio"
+  ]
+ }
+]

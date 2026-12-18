@@ -84,8 +84,8 @@ def head(title, desc, url, extra='', robots='index, follow', og_type='website', 
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 '''
 
-AUTHOR = ('Reis Esteves Advogados · Dr. Murilo Carvalho Esteves (OAB/SP 379.705) e '
-          'Dr. Guilherme Weckwerth dos Reis Moraes (OAB/SP 353.092)')
+AUTHOR = ('Reis Esteves Advogados · <a class="link" href="/socios/murilo-carvalho-esteves/">Dr. Murilo Carvalho Esteves</a> (OAB/SP 379.705) e '
+          '<a class="link" href="/socios/guilherme-weckwerth-dos-reis-moraes/">Dr. Guilherme Weckwerth dos Reis Moraes</a> (OAB/SP 353.092)')
 
 AREAS = {
     'Recuperação de contas': ('/recuperacao-de-contas/', 'Recuperação de contas'),
@@ -128,8 +128,8 @@ def render_post(p, header, footer, others, preview=False):
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": p['title'],
           "description": p['summary'], "datePublished": p['dt'].isoformat(), "dateModified": p['dt'].isoformat(),
           "inLanguage": "pt-BR", "mainEntityOfPage": url, **({"image": SITE + img} if img else {}), "articleSection": p['category'],
-          "author": [{"@type": "Person", "@id": SITE + "/#murilo-esteves", "name": "Murilo Carvalho Esteves", "jobTitle": "Advogado", "identifier": "OAB/SP 379.705", "url": SITE + "/#socios"},
-                     {"@type": "Person", "@id": SITE + "/#guilherme-moraes", "name": "Guilherme Weckwerth dos Reis Moraes", "jobTitle": "Advogado", "identifier": "OAB/SP 353.092", "url": SITE + "/#socios"}],
+          "author": [{"@type": "Person", "@id": SITE + "/#murilo-esteves", "name": "Murilo Carvalho Esteves", "jobTitle": "Advogado", "identifier": "OAB/SP 379.705", "url": SITE + "/socios/murilo-carvalho-esteves/"},
+                     {"@type": "Person", "@id": SITE + "/#guilherme-moraes", "name": "Guilherme Weckwerth dos Reis Moraes", "jobTitle": "Advogado", "identifier": "OAB/SP 353.092", "url": SITE + "/socios/guilherme-weckwerth-dos-reis-moraes/"}],
           "publisher": {"@type": "LegalService", "@id": SITE + "/#escritorio", "name": "Reis Esteves Advogados", "url": SITE + '/'}}
     srcs = ''.join(f'<li><a href="{html.escape(u)}" target="_blank" rel="noopener nofollow">{html.escape(n)}</a></li>' for n, u in p['sources_list'])
     rel = ''.join(f'<li><a href="/jusletter/{o["slug"]}/"><span>{html.escape(o["category"])}</span>{html.escape(o["title"])}</a></li>' for o in others[:3])
@@ -242,6 +242,11 @@ def main():
         write('/jusletter/feed.xml', render_feed(pub))
     update_sitemap(pub)
     update_llms(pub)
+    autor = ''.join(f'<li><a class="link" href="/jusletter/{p["slug"]}/">{html.escape(p["title"])}</a></li>' for p in pub[:6])
+    for sp in glob.glob(os.path.join(ROOT, 'socios/*/index.html')):
+        t = open(sp, encoding='utf-8').read()
+        t = re.sub(r'<!--JL-AUTOR-->.*?<!--/JL-AUTOR-->', lambda m: '<!--JL-AUTOR-->' + autor + '<!--/JL-AUTOR-->', t, flags=re.S)
+        open(sp, 'w', encoding='utf-8').write(t)
     hp = os.path.join(ROOT, 'index.html'); h = open(hp, encoding='utf-8').read()
     latest = ''.join(f'<li class="hl"><a href="/jusletter/{p["slug"]}/">' + (f'<img src="{thumb_for(p["slug"])}" width="720" height="405" loading="lazy" decoding="async" alt="">' if img_for(p['slug']) else '') + f'<span class="hl__meta">{html.escape(p["category"])} · {data_br(p["dt"])}</span><strong>{html.escape(p["title"])}</strong></a></li>' for p in pub[:3])
     h = re.sub(r'<!--JL-LATEST-->.*?<!--/JL-LATEST-->', '<!--JL-LATEST-->' + latest + '<!--/JL-LATEST-->', h, flags=re.S)

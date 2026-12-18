@@ -442,3 +442,5 @@ img { max-width: 100%; height: auto; display: block; }
   .hl:first-child strong { font-size: 1.4rem; }
 }
 @media (prefers-reduced-motion: reduce) { .hl img { transition: none; } }
+.socio__photo { width: 100%; max-width: 440px; height: auto; border-radius: 24px; margin-bottom: 40px; display: block; }
+.socio__oab { margin-top: 16px; font: 600 1rem var(--display); color: var(--gold); letter-spacing: .02em; }
