@@ -1,12 +1,12 @@
-# Aviso — Recesso de fim de ano 2026/2027 (aguardando aprovação do Dr. Murilo)
+# Aviso — Recesso de fim de ano 2026/2027 (aprovado e agendado em 18/12)
 
 Artes:
 - Feed (1080x1350): img/redes/avisos/recesso-2026-feed.jpg
 - Stories e TikTok (1080x1920): img/redes/avisos/recesso-2026-stories.jpg
 - Google (1200x900): img/redes/avisos/recesso-2026-google.jpg
 
-Agenda proposta:
-- Feed + Story + Google + TikTok: domingo, 20/12, às 10:30 (o feed de 20/12 tem só 1 post agendado)
+Agenda (agendado no Metricool):
+- Hoje, 18/12: feed e Google às 14:00, TikTok às 14:15, Story às 14:30 (a pedido do Dr. Murilo, mesmo com 2 posts de feed já no dia)
 - Story de lembrete: terça, 22/12, às 17:00
 - Story de lembrete: quarta, 23/12, às 10:00
 
