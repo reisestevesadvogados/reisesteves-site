@@ -99,9 +99,9 @@ AREAS = {
     'Empresas e patrimônio': ('/empresas-e-patrimonio/', 'Empresas e patrimônio'),
     'Direito trabalhista': ('/empresas-e-patrimonio/', 'Empresas e patrimônio'),
     'Médicos e clínicas': ('/clinicas-medicas/', 'Setor 360° para clínicas médicas'),
-    'Direito do consumidor': ('/outras-areas/', 'Família, consumidor e previdenciário'),
-    'Direito previdenciário': ('/outras-areas/', 'Família, consumidor e previdenciário'),
-    'Responsabilidade civil': ('/outras-areas/', 'Família, consumidor e previdenciário'),
+    'Direito do consumidor': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
+    'Direito previdenciário': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
+    'Responsabilidade civil': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
 }
 
 def area_link(cat):
