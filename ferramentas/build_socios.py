@@ -82,6 +82,7 @@ def page(s, outro, header, footer):
           <p class="side__title">Fale com o escritório</p>
           <p>Conte o que aconteceu pelo WhatsApp. A equipe indica os próximos passos e quais documentos são necessários.</p>
           <a class="btn btn--bronze" href="{wa}" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+          {''.join(f'<p class="side__small"><a href="{E(u)}" target="_blank" rel="noopener me">Perfil no LinkedIn</a></p>' for u in s.get('sameAs', []))}
           <p class="side__small">Já é cliente? <a href="https://wa.me/5514991643403" target="_blank" rel="noopener">(14) 99164-3403</a></p>
         </div>
       </aside>
