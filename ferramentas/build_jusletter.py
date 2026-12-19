@@ -102,6 +102,7 @@ AREAS = {
     'Direito do consumidor': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
     'Direito previdenciário': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
     'Responsabilidade civil': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
+    'Família e sucessões': ('/outras-areas/', 'Família, criminal, bancário, consumidor e previdenciário'),
 }
 
 def area_link(cat):
