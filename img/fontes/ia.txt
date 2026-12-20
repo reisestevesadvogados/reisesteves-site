@@ -1,0 +1,6 @@
+# Imagens geradas por IA neste banco (enviadas ou aprovadas pelo Dr. Murilo)
+# Ao usar qualquer uma delas no Instagram, marcar isAiGenerated: true no Metricool.
+aeroporto-atrasado.jpg
+aeroporto-embarque.jpg
+trabalhador-relogio.jpg
+familia-alvara.jpg
