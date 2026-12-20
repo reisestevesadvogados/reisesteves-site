@@ -9,7 +9,6 @@ status: rascunho
 summary: Os prazos processuais estão suspensos de 20 de dezembro a 20 de janeiro, e os fóruns funcionam em plantão até 6 de janeiro. Casos urgentes, como pedidos de alimentos, liminares de saúde e medidas protetivas, continuam sendo atendidos.
 ig_title: O Judiciário entrou em recesso
 ig_sub: Prazos parados até 20/1. Veja o que o plantão ainda atende
-ig_focus: 0.15
 sources: Jornal do Brasil|https://www.jb.com.br/editorias/2026/12/03/recesso-judiciario-2026-prazos-suspensos-20-dezembro-20-janeiro.html; AASP|https://www.aasp.org.br/produtos-servicos/expediente-forense/recesso-forense-2026-2027/; Planalto (Código de Processo Civil)|https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
 ---
 Desde este domingo (20), o Judiciário brasileiro está em **recesso de fim de ano**. Para quem tem um processo em andamento, a dúvida é natural: o caso fica parado? E se surgir uma urgência nas festas?
