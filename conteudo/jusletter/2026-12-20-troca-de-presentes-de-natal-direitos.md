@@ -5,7 +5,7 @@ date: 2026-12-20
 time: 19:30
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: Na loja física, a troca por tamanho, cor ou gosto é cortesia, mas a promessa feita na compra vira obrigação. Já nas compras pela internet, o consumidor pode desistir em até 7 dias após o recebimento, e o defeito sempre dá direito a solução.
 ig_title: O presente não serviu?
 ig_sub: Quando a loja é obrigada a trocar e quando é só cortesia

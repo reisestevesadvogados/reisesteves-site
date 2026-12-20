@@ -5,7 +5,7 @@ date: 2026-12-20
 time: 15:00
 category: Direito trabalhista
 type: Notícia
-status: rascunho
+status: publicado
 summary: As festas de fim de ano são o primeiro grande teste da jornada de 42 horas e das duas folgas semanais. Abrir no feriado depende da convenção coletiva, o trabalho no feriado sem folga compensatória é pago em dobro e os temporários seguem as mesmas regras.
 ig_title: Natal na escala 5x2
 ig_sub: Feriado, folga e hora extra: o que o comércio precisa saber

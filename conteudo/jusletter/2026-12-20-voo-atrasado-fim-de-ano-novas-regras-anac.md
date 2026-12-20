@@ -5,7 +5,7 @@ date: 2026-12-20
 time: 11:00
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: As alterações da Anac na Resolução 400 já estão em vigor e valem para quem viaja neste fim de ano. A companhia deve avisar o atraso por canais digitais, oferecer alimentação a partir de 2 horas e hospedagem a partir de 4 horas, mesmo quando a causa é o clima.
 ig_title: Voo atrasado nas férias?
 ig_sub: As novas regras da Anac já valem. Veja o que a companhia deve fazer
