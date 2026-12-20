@@ -2,7 +2,7 @@
 title: O presente não serviu? Quando a loja é obrigada a trocar e quando a troca é só cortesia
 slug: troca-de-presentes-de-natal-direitos
 date: 2026-12-20
-time: 15:00
+time: 19:30
 category: Direito do consumidor
 type: Notícia
 status: rascunho
