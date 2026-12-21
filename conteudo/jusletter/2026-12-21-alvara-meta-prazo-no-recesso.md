@@ -7,8 +7,8 @@ category: Crianças e adolescentes online
 type: Notícia
 status: rascunho
 summary: Famílias e criadores notificados pela Meta têm 20 dias para apresentar o alvará judicial exigido pelo ECA Digital, sob risco de bloqueio da conta. Com o recesso forense até 6 de janeiro e a análise judicial demorada, organizar o pedido agora faz diferença.
-ig_title: O prazo da Meta e o recesso
-ig_sub: Alvará infantil: por que organizar o pedido agora faz diferença
+ig_title: Alvará em 20 dias?
+ig_sub: O prazo da Meta corre mesmo no recesso
 sources: O Tempo|https://www.otempo.com.br/brasil/2026/12/13/meta-exige-alvara-judicial-de-influenciadores-que-publicam-fotos-de-criancas; Revista Quero|https://querobolsa.com.br/revista/alvara-judicial-para-postar-filhos; Jornal do Brasil|https://www.jb.com.br/editorias/2026/12/03/recesso-judiciario-2026-prazos-suspensos-20-dezembro-20-janeiro.html
 ---
 Nas últimas semanas, criadores e famílias que mostram a rotina dos filhos nas redes começaram a receber um e-mail da Meta com o assunto **"Menores - Envio de Alvará Judicial em 20 dias"**. Quem não apresentar a autorização pode ter a conta **bloqueada no Brasil**. O problema é que boa parte desses prazos vence justamente durante o **recesso do Judiciário**, que vai de 20 de dezembro a 6 de janeiro.
