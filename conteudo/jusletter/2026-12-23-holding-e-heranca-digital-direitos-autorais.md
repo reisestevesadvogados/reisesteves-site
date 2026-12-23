@@ -5,7 +5,7 @@ date: 2026-12-23
 time: 11:00
 category: Empresas e patrimônio
 type: Notícia
-status: rascunho
+status: publicado
 summary: A morte do ator e diretor, aos 96 anos, reacende o debate sobre quem administra a obra e o nome de um artista depois que ele parte. No Brasil, uma holding pode concentrar direitos autorais, marcas e receitas digitais, mas há limites: a imagem e os direitos morais não se transferem.
 ig_title: Sua obra pode ir para uma holding?
 ig_sub: Direitos autorais, marca e perfis: o que pode e o que não pode
