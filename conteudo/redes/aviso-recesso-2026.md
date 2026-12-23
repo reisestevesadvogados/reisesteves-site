@@ -8,7 +8,7 @@ Artes:
 Agenda (agendado no Metricool):
 - Hoje, 18/12: feed e Google às 14:00, TikTok às 14:15, Story às 14:30 (a pedido do Dr. Murilo, mesmo com 2 posts de feed já no dia)
 - Story de lembrete: terça, 22/12, às 17:00
-- Story de lembrete: quarta, 23/12, às 10:00
+- Story de lembrete: quarta, 23/12, às 10:00 (republicado pelo Windsor.ai às 14:10, a pedido do Dr. Murilo)
 
 ## Instagram (feed)
 
