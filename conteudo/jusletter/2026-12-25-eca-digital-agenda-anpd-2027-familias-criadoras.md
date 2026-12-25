@@ -5,7 +5,7 @@ date: 2026-12-25
 time: 19:30
 category: Crianças e adolescentes online
 type: Notícia
-status: rascunho
+status: publicado
 summary: A ANPD publicou sua agenda para 2027 e 2028 com 11 ações sobre crianças e adolescentes no ambiente digital, incluindo supervisão parental, anúncios e conteúdo pago, inteligência artificial e deepfakes. Para quem produz conteúdo com filhos ou contrata perfis infantis, o próximo biênio deve trazer regras mais detalhadas.
 ig_title: ECA Digital em 2027
 ig_sub: O que a ANPD vai regulamentar e o que muda para famílias criadoras

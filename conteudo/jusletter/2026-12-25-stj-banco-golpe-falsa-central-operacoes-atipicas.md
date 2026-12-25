@@ -5,7 +5,7 @@ date: 2026-12-25
 time: 15:00
 category: Golpes digitais e Pix
 type: Notícia
-status: rascunho
+status: publicado
 summary: A 3ª Turma do STJ decidiu que o banco que deixa passar operações claramente atípicas não pode culpar só a vítima. Uma cliente idosa que perdeu R$ 84 mil em três transações no mesmo dia deverá ser ressarcida integralmente.
 ig_title: Golpe da falsa central
 ig_sub: STJ manda banco devolver R$ 84 mil por não barrar o golpe

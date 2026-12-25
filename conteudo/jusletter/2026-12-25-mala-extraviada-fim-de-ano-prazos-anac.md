@@ -5,7 +5,7 @@ date: 2026-12-25
 time: 11:00
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: Pelas regras da Anac, a companhia tem até 7 dias para devolver a bagagem em voos nacionais e 21 dias em internacionais. Enquanto isso, quem está fora de casa pode ser ressarcido de compras essenciais, e o registro no aeroporto faz toda a diferença.
 ig_title: A mala não chegou?
 ig_sub: Prazos da companhia aérea e o que você pode cobrar
