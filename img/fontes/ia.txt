@@ -4,3 +4,6 @@ aeroporto-atrasado.jpg
 aeroporto-embarque.jpg
 trabalhador-relogio.jpg
 familia-alvara.jpg
+plantao-12x36.jpg
+pai-bebe.jpg
+carro-oficina.jpg
