@@ -5,7 +5,7 @@ date: 2026-12-26
 time: 15:00
 category: Direito trabalhista
 type: Notícia
-status: rascunho
+status: publicado
 summary: A partir de 1º de janeiro de 2027, a licença-paternidade passa de 5 para 10 dias e vira benefício do INSS, também para autônomos, MEIs e desempregados que mantêm a qualidade de segurado. O decreto que regulamenta a Lei 15.371/2026 saiu em 23 de dezembro.
 ig_title: Licença-paternidade de 10 dias
 ig_sub: Vale em 1º de janeiro, com salário-paternidade e estabilidade

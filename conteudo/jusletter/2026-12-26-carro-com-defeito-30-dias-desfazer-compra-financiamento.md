@@ -5,7 +5,7 @@ date: 2026-12-26
 time: 11:00
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: Duas sentenças divulgadas nesta semana desfizeram a compra de veículos, um usado e um zero-quilômetro, porque o problema não foi resolvido em 30 dias. Em uma delas, o financiamento caiu junto com a compra.
 ig_title: Carro com defeito
 ig_sub: Passou de 30 dias na oficina? Veja quando dá para desfazer a compra

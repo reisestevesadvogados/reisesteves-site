@@ -5,7 +5,7 @@ date: 2026-12-26
 time: 19:30
 category: Direito trabalhista
 type: Notícia
-status: rascunho
+status: publicado
 summary: A SDI-1 do TST decidiu, por 7 votos a 6, que a escala 12x36 não pode ser combinada com banco de horas, mesmo com previsão em norma coletiva. Hospitais, clínicas, portarias e restaurantes que usam os dois regimes devem revisar a escala de Réveillon.
 ig_title: 12x36 com banco de horas
 ig_sub: TST invalida a combinação. Veja o risco nos plantões de fim de ano
