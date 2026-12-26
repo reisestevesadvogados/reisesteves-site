@@ -10,6 +10,8 @@ summary: A partir de 1º de janeiro de 2027, a licença-paternidade passa de 5 p
 ig_title: Licença-paternidade de 10 dias
 ig_sub: Vale em 1º de janeiro, com salário-paternidade e estabilidade
 ig_focus: 0.5
+ig_hook: Vai ser pai em 2027? A licença agora é de *10 dias*
+ig_card: Vale a partir de 1º de janeiro, com salário-paternidade do INSS, inclusive para MEI e autônomo, e estabilidade até um mês após o retorno.
 sources: Planalto (Lei 15.371/2026)|https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15371.htm; Agência Brasil|https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/licenca-paternidade-sobe-para-10-dias-partir-do-inicio-de-2027; Agência Gov|https://agenciagov.ebc.com.br/noticias/202612/inss-tem-novos-beneficios-para-garantir-mais-protecao-social
 ---
 Quem vai ser pai em 2027 terá mais tempo em casa. A **Lei 15.371/2026** começa a valer em **1º de janeiro** e amplia a licença-paternidade de 5 para **10 dias**. O governo publicou em 23 de dezembro o decreto que regulamenta a lei e cria, na prática, o **salário-paternidade** do INSS.

@@ -10,6 +10,9 @@ summary: A SDI-1 do TST decidiu, por 7 votos a 6, que a escala 12x36 não pode s
 ig_title: 12x36 com banco de horas
 ig_sub: TST invalida a combinação. Veja o risco nos plantões de fim de ano
 ig_focus: 0.5
+ig_hook: Plantão 12x36 com banco de horas? O TST diz que *não pode*
+ig_card: A SDI-1 invalidou a combinação, mesmo com previsão em convenção coletiva. As horas além da 8ª diária podem virar hora extra.
+ig_fx: 0.6
 sources: Migalhas (análise da decisão)|https://www.migalhas.com.br/depeso/470267/tst-invalida-a-adocao-simultanea-de-banco-de-horas-e-escala-12x36; Migalhas (plantões de fim de ano)|https://www.migalhas.com.br/depeso/471115/riscos-da-compensacao-por-banco-de-horas-apos-a-tese-da-sdi-1-do-tst
 ---
 Na virada do ano, hospitais, clínicas, portarias, condomínios, hotéis e restaurantes funcionam no limite, e é comum que plantões se estendam e o saldo vá para o **banco de horas**. Uma decisão recente do **Tribunal Superior do Trabalho (TST)** acende um alerta para quem trabalha na escala **12x36**: a Corte entendeu que os dois regimes **não podem ser usados ao mesmo tempo** para os mesmos trabalhadores.

@@ -10,6 +10,9 @@ summary: Duas sentenças divulgadas nesta semana desfizeram a compra de veículo
 ig_title: Carro com defeito
 ig_sub: Passou de 30 dias na oficina? Veja quando dá para desfazer a compra
 ig_focus: 0.5
+ig_hook: O carro voltou da oficina com *o mesmo defeito?*
+ig_card: Passados 30 dias sem solução, o CDC permite pedir a troca, o dinheiro de volta ou o abatimento do preço. Em alguns casos, o financiamento cai junto.
+ig_fx: 0.42
 sources: Migalhas (carro usado, TJGO)|https://www.migalhas.com.br/quentes/471091/juiza-desfaz-compra-de-carro-por-falha-no-cambio-nao-sanada-em-30-dias; Migalhas (zero-quilômetro, TJSP)|https://www.migalhas.com.br/quentes/471079/juiz-desfaz-compra-de-carro-0-km-apos-6-meses-de-espera-por-conserto
 ---
 Comprar um carro costuma ser a maior despesa do ano para muitas famílias. Quando ele começa a dar problema e passa mais tempo na oficina do que na garagem, a dúvida é sempre a mesma: **é preciso esperar o conserto para sempre?** Duas sentenças divulgadas pelo Migalhas nesta semana mostram que o Código de Defesa do Consumidor (CDC) estabelece um limite.

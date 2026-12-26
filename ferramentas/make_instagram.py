@@ -12,6 +12,12 @@ Campos opcionais no front matter do post:
   ig_title  título curto da arte (padrão: title)
   ig_sub    subtítulo da arte (padrão: primeira frase do summary)
   ig_focus  recorte vertical da foto, de 0 (topo) a 1 (base); padrão 0.5
+  ig_fx     recorte horizontal da foto, de 0 (esquerda) a 1 (direita); padrão 0.5
+
+Variante "cartão" (aprovada pelo Dr. Murilo em 26/12/2026; padrão para posts novos):
+  ig_hook   título-gancho em forma de pergunta; trechos entre *asteriscos* saem em dourado
+  ig_card   2 ou 3 linhas que explicam o ponto principal, num cartão azul-noite com o selo "Leia a legenda"
+  Com ig_card preenchido, a arte sai no estilo cartão; sem ele, no estilo clássico (ig_title + ig_sub).
 A foto vem de ferramentas/imagens.json; sem mapeamento, usa FOTO_PADRAO.
 
 Também gera a versão de Stories (1080x1920) em img/redes/jusletter/stories/<slug>.jpg.
@@ -47,11 +53,11 @@ def wrap(d, text, font, maxw):
     out.append(cur)
     return out
 
-def photo(path, focus=0.5):
+def photo(path, focus=0.5, fx=0.5):
     src = Image.open(path).convert('RGB')
     s = max(W / src.width, H / src.height)
     src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
-    l = (src.width - W) // 2; t = int((src.height - H) * focus)
+    l = int((src.width - W) * fx); t = int((src.height - H) * focus)
     im = src.crop((l, t, l + W, t + H))
     im = ImageEnhance.Contrast(im).enhance(1.06); im = ImageEnhance.Color(im).enhance(1.05)
     return im.convert('RGBA')
@@ -76,10 +82,79 @@ def first_sentence(s, maxlen=110):
     s = re.split(r'(?<=[.!?])\s', s.strip())[0]
     return s if len(s) <= maxlen else s[:maxlen].rsplit(' ', 1)[0] + '…'
 
+NIGHT = (10, 20, 38); BRONZE = (184, 135, 90); GOLD = (227, 201, 166)
+AREA = {'DIREITO DO CONSUMIDOR': BRONZE, 'DIREITO TRABALHISTA': (110, 150, 210), 'DIREITO PREVIDENCIÁRIO': (120, 170, 120),
+        'GOLPES DIGITAIS E PIX': (220, 120, 100), 'GOLPES DIGITAIS': (220, 120, 100), 'FAMÍLIA E SUCESSÕES': (190, 130, 150),
+        'CRIANÇAS E ADOLESCENTES ONLINE': (230, 190, 110), 'CRIADORES DE CONTEÚDO': (170, 140, 220),
+        'RECUPERAÇÃO DE CONTAS': (110, 190, 200), 'EMPRESAS E PATRIMÔNIO': GOLD, 'MÉDICOS E CLÍNICAS': (120, 190, 170)}
+
+def tokens(text):
+    out, hl = [], False
+    for part in re.split(r'(\*)', text):
+        if part == '*': hl = not hl; continue
+        out += [(w, hl) for w in part.split()]
+    return out
+
+def wrap_tokens(d, toks, font, maxw):
+    lines, cur = [], []
+    for t in toks:
+        test = cur + [t]
+        if d.textlength(' '.join(w for w, _ in test), font=font) <= maxw or not cur: cur = test
+        else: lines.append(cur); cur = [t]
+    lines.append(cur); return lines
+
+def draw_tokens(d, x, y, line, font, col, colhl):
+    for w, h in line:
+        d.text((x, y), w, font=font, fill=colhl if h else col); x += d.textlength(w + ' ', font=font)
+
+def gradient(stops):
+    g = Image.new('L', (W, H)); d = ImageDraw.Draw(g)
+    for y in range(H):
+        a = 0
+        for y0, y1, a0, a1 in stops:
+            if y0 <= y <= y1: a = max(a, a0 + (a1 - a0) * (y - y0) / max(1, y1 - y0))
+        d.line([(0, y), (W, y)], fill=int(255 * a))
+    sh = Image.new('RGBA', (W, H), NIGHT + (255,)); sh.putalpha(g); return sh
+
+def cartao(p, foto, out):
+    st = H == 1920
+    im = photo(foto, float(p.get('ig_focus', .5)), float(p.get('ig_fx', .5)))
+    hook = p.get('ig_hook') or p.get('ig_title') or p['title']
+    d0 = ImageDraw.Draw(im); size = 84
+    while True:
+        ft = f('SemiBold', size); lines = wrap_tokens(d0, tokens(hook), ft, W - 2 * M - 30)
+        if len(lines) <= 4 or size <= 62: break
+        size -= 4
+    lh = int(size * 1.1); y0 = 300 if st else 170
+    im.alpha_composite(gradient([(0, y0 + lh * len(lines) + 160, .78, 0), (H - (900 if st else 640), H, 0, .9)]))
+    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
+    for i, ln in enumerate(lines): draw_tokens(ds, M - 3, y0 + i * lh, ln, ft, (0, 0, 0, 140), (0, 0, 0, 140))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(im)
+    cat = p.get('category', '').upper(); top = 170 if st else M - 10
+    tag(d, ['JUSLETTER', cat], top=top)
+    d.rectangle([W - M - 46, top + 64, W - M, top + 68], fill=AREA.get(cat, BRONZE))
+    for i, ln in enumerate(lines): draw_tokens(d, M - 3, y0 + i * lh, ln, ft, (255, 255, 255), GOLD)
+    fc = f('Regular', 33); tl = wrap(d, p['ig_card'], fc, W - 2 * M - 88)
+    ch = 44 + len(tl) * 46 + 30 + 52 + 40; cy = H - (360 if st else 250) - ch
+    box = Image.new('RGBA', (W, H), (0, 0, 0, 0)); db = ImageDraw.Draw(box)
+    db.rounded_rectangle([M, cy, W - M, cy + ch], 28, fill=NIGHT + (205,), outline=(255, 255, 255, 40), width=2)
+    db.rectangle([M + 44, cy + 30, M + 92, cy + 34], fill=GOLD)
+    im.alpha_composite(box); d = ImageDraw.Draw(im); y = cy + 54
+    for ln in tl: d.text((M + 44, y), ln, font=fc, fill=(255, 255, 255, 240)); y += 46
+    y += 22; fp = f('SemiBold', 24); lab = 'Leia a legenda'; pw = d.textlength(lab, font=fp) + 64
+    d.rounded_rectangle([M + 44, y, M + 44 + pw, y + 50], 25, fill=BRONZE)
+    d.text((M + 44 + 32, y + 25), lab, font=fp, fill='white', anchor='lm')
+    lg = LOGO.resize((230, round(LOGO.height * 230 / LOGO.width)), Image.LANCZOS)
+    im.alpha_composite(lg, ((W - lg.width) // 2, H - lg.height - (290 if st else 70)))
+    d.text((W // 2, H - (250 if st else 50)), OAB, font=f('Regular', 17), fill=(255, 255, 255, 150), anchor='mt')
+    im.convert('RGB').save(out, quality=92, optimize=True, progressive=True)
+
 def arte(p, foto, out, altura=1350):
     global H, Y0
     H = altura; Y0 = 180 if altura == 1350 else 300
-    im = photo(foto, float(p.get('ig_focus', .5)))
+    if p.get('ig_card'): return cartao(p, foto, out)
+    im = photo(foto, float(p.get('ig_focus', .5)), float(p.get('ig_fx', .5)))
     title = p.get('ig_title') or p['title']
     sub = p.get('ig_sub') or first_sentence(p.get('summary', ''))
     d0 = ImageDraw.Draw(im)
