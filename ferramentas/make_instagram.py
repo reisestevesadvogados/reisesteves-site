@@ -92,7 +92,9 @@ def tokens(text):
     out, hl = [], False
     for part in re.split(r'(\*)', text):
         if part == '*': hl = not hl; continue
-        out += [(w, hl) for w in part.split()]
+        for w in part.split():
+            if out and w[0] in ',.;:!?)' and not hl: out[-1] = (out[-1][0] + w, out[-1][1])
+            else: out.append((w, hl))
     return out
 
 def wrap_tokens(d, toks, font, maxw):
