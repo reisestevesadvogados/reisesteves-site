@@ -18,8 +18,14 @@ Pesquise sempre com a data atual. Prefira fatos das últimas 24 a 48 horas; tema
 ## 2. Temas que trazem clientes (prioridade)
 Atraso e cancelamento de voo · golpes digitais e Pix (MED, responsabilidade do banco) · perfil falso e uso de imagem · contas e redes bloqueadas, hackeadas, banidas, shadowban · criadores de conteúdo e influenciadores (contratos, publi, marca) · escala 5x2 e jornada · alvará judicial infantil / ECA Digital · divórcio e inventário em cartório, pensão, guarda · empréstimo não reconhecido · demissão e verbas · INSS, BPC, revisões · e-commerce e marketplaces · LGPD · holding e patrimônio · clínicas médicas · reputação online (Google, Reclame Aqui).
 
+## 2b. Temas de grande audiência (para Reels e carrosséis)
+- **Brigas de marcas e empresas famosas**, brasileiras e estrangeiras, sempre com a ponte para o empresário comum: Nike x Total 90 (EUA: quem usa primeiro; Brasil: quem registra), Ploc e Ping Pong perdidas por 5 anos sem uso, Big Mac na Europa, Apple x Gradiente pelo "iPhone", marca extinta por falta de renovação.
+- **Casos policiais e operações** ligados às áreas do escritório: golpes digitais, falso advogado, perfis falsos, fraudes bancárias. Linguagem: "suspeitos", "investigados", "segundo a polícia"; foco no mecanismo do golpe e em como se proteger.
+- **Julgamentos que viraram assunto** (STF, STJ, tribunais estrangeiros) com impacto no dia a dia.
+- Critério: o tema precisa interessar a um público grande **e** ter uma ponte natural para um serviço do escritório (marcas, direito digital, consumidor, empresas, família, trabalho).
+
 ## 3. Evitar
-Política partidária e eleições, bets e rifas, casos criminais de famosos, temas só institucionais (recesso, posse), qualquer tema que possa se voltar contra o escritório ou criticar a própria plataforma onde o conteúdo será publicado.
+Política partidária e eleições, bets e rifas, exposição gratuita de vítimas, temas só institucionais (recesso, posse), qualquer tema que possa se voltar contra o escritório ou criticar a própria plataforma onde o conteúdo será publicado.
 
 ## 4. Não repetir
 Antes de propor, confira no repositório `reisesteves-site`:
