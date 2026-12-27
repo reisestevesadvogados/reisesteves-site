@@ -5,7 +5,7 @@ date: 2026-12-27
 time: 11:00
 category: Direito trabalhista
 type: Artigo
-status: rascunho
+status: publicado
 summary: A emenda da escala 5x2 fixou um limite máximo de 42 horas semanais, não uma obrigação de trabalhar mais. Para quem tem contrato de 6 horas, concentrar a jornada em cinco dias muda o contrato e exige cuidados.
 ig_title: Trabalha 6 horas e a 5x2 chegou?
 ig_sub: O que a empresa pode mudar e o que depende do seu contrato
