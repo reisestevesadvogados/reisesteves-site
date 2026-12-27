@@ -1,0 +1,86 @@
+{
+ "foto": "ipva-chave-documento",
+ "cenas": [
+  {
+   "dur": 3.0,
+   "tam": 80,
+   "foto": true,
+   "linhas": [
+    "Recebeu o boleto",
+    "do IPVA",
+    "*pelo WhatsApp?*"
+   ]
+  },
+  {
+   "dur": 2.4,
+   "tam": 92,
+   "linhas": [
+    "calma.",
+    "pode ser *golpe.*"
+   ],
+   "ritmo": 0.5
+  },
+  {
+   "dur": 3.4,
+   "tam": 66,
+   "linhas": [
+    "A Fazenda de SP *não envia*",
+    "boleto, QR Code ou link",
+    "por mensagem."
+   ]
+  },
+  {
+   "dur": 4.6,
+   "tam": 70,
+   "linhas": [
+    "Antes de *pagar:*"
+   ],
+   "itens": [
+    "gere o Pix só no site oficial",
+    "confira se o favorecido é a *Fazenda*",
+    "desconto acima de 3%? *desconfie*"
+   ],
+   "ritmo": 0.38
+  },
+  {
+   "dur": 3.4,
+   "tam": 70,
+   "linhas": [
+    "Já pagou?",
+    "quem paga ao golpista",
+    "*continua devendo* o imposto."
+   ]
+  },
+  {
+   "dur": 4.4,
+   "tam": 70,
+   "linhas": [
+    "Aja *rápido:*"
+   ],
+   "itens": [
+    "peça o MED no app do banco",
+    "faça o boletim de ocorrência",
+    "guarde comprovante, prints e o site"
+   ],
+   "ritmo": 0.38
+  },
+  {
+   "dur": 2.8,
+   "tam": 70,
+   "linhas": [
+    "Em SP, o IPVA vence",
+    "a partir de 11 *de janeiro.*"
+   ]
+  },
+  {
+   "dur": 4.5,
+   "tam": 74,
+   "cta": true,
+   "linhas": [
+    "comenta *IPVA*",
+    "que eu te mando",
+    "o passo a passo"
+   ]
+  }
+ ]
+}
