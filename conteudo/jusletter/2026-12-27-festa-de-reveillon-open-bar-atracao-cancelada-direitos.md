@@ -5,7 +5,7 @@ date: 2026-12-27
 time: 15:00
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: Procons de vários estados divulgaram orientações para a virada do ano. O que foi anunciado pelo organizador faz parte do contrato, e falhas no open bar, na programação ou na estrutura abrem caminho para exigir o cumprimento, aceitar algo equivalente ou pedir o dinheiro de volta.
 ig_title: Réveillon que não cumpriu o prometido
 ig_sub: Open bar, atração cancelada e consumação mínima: seus direitos

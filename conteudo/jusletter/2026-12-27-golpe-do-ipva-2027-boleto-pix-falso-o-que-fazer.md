@@ -5,7 +5,7 @@ date: 2026-12-27
 time: 19:30
 category: Direito do consumidor
 type: Notícia
-status: rascunho
+status: publicado
 summary: O IPVA 2027 em São Paulo vence a partir de 11 de janeiro, mas sites e mensagens falsas já oferecem boletos e QR Codes com descontos irreais. Quem paga ao golpista continua devendo o imposto, por isso agir rápido faz diferença.
 ig_title: Golpe do IPVA 2027
 ig_sub: Como conferir o Pix e o boleto antes de pagar o imposto
