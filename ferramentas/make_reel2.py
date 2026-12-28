@@ -157,6 +157,30 @@ class Reel:
         if k not in self.cache: self.cache[k] = shadowed(load(foto, w, h))
         return self.cache[k]
 
+    def png(self, path, w):
+        k = ('png', path, w)
+        if k not in self.cache:
+            im = Image.open(os.path.join(ROOT, 'img/fontes', path)).convert('RGBA')
+            im = im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
+            self.cache[k] = shadowed(im, 22, 18, 160)
+        return self.cache[k]
+
+    def cena(self, path, t, lt):
+        k = ('cena', path)
+        if k not in self.cache:
+            im = Image.open(os.path.join(ROOT, 'img/fontes', path)).convert('RGB')
+            ww, hh = WX1 - WX0, WY1 - WY0; s = max(ww * 1.12 / im.width, hh * 1.12 / im.height)
+            self.cache[k] = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+        im = self.cache[k]; ww, hh = WX1 - WX0, WY1 - WY0
+        z = 1 + .05 * min(1, lt / 3); cw, ch = int(ww / z * 1.0), int(hh / z)
+        l = (im.width - cw) // 2; tp = (im.height - ch) // 2
+        c = im.crop((l, tp, l + cw, tp + ch)).resize((ww, hh), Image.BILINEAR).convert('RGBA')
+        g = Image.new('L', (1, hh)); 
+        for y in range(hh): g.putpixel((0, y), int(200 * max(0, 1 - y / (hh * .45)) + 90 * max(0, (y - hh * .7) / (hh * .3))))
+        c = Image.alpha_composite(c, Image.merge('RGBA', [Image.new('L', (ww, hh), 0)] * 3 + [g.resize((ww, hh))]))
+        m = Image.new('L', (ww, hh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, ww - 1, hh - 1), 26, fill=255); c.putalpha(m)
+        return c
+
     def beat_at(self, t):
         for b in self.beats:
             if b['t'] <= t < b['fim']: return b
@@ -190,6 +214,28 @@ class Reel:
         cx, cy = W / 2, v.get('y', WY0 + 720)
         a_in = 1.0 if v.get('cont') else back(lt / .45); fade = 1 - ease((lt - (dur - .18)) / .18) if v.get('sai', True) else 1
         if tp == 'nada' or a_in <= 0: return
+        if tp == 'cena':
+            c = self.cena(v['foto'], t, lt)
+            if fade < 1 or lt < .25:
+                c = c.copy(); al = min(1, lt / .25) * fade; c.putalpha(c.getchannel('A').point(lambda q: int(q * al)))
+            lay.alpha_composite(c, (WX0, WY0)); return
+        if tp == 'recorte':
+            im = self.png(v['png'], v.get('w', 560)); modo = v.get('modo', 'cai')
+            if modo == 'cai':
+                k = back(lt / .5); y = cy - (1 - k) * 700; r = v.get('rot', -6) * k + (1 - k) * 25
+                paste_center(lay, im, cx, y, 1, r, min(1, lt / .15) * fade)
+            elif modo == 'zoom':
+                k = back(lt / .45); paste_center(lay, im, cx, cy, .6 + .4 * k + .04 * lt, v.get('rot', 0), min(1, k) * fade)
+            elif modo == 'treme':
+                k = back(lt / .4); sh = math.sin(lt * 60) * 10 * max(0, 1 - abs(lt - .9) / .4)
+                paste_center(lay, im, cx + sh, cy + (1 - k) * 160, 1, v.get('rot', 4), min(1, k) * fade)
+            elif modo == 'desliza':
+                k = back(lt / .5); paste_center(lay, im, cx + (1 - k) * 900 * v.get('lado', 1), cy, 1, v.get('rot', -4) * k, fade)
+            if v.get('risca'):
+                d = ImageDraw.Draw(lay); p1 = ease((lt - .35) / .18); p2 = ease((lt - .5) / .18); L = 220
+                if p1 > 0: d.line((cx - L, cy - L, cx - L + 2 * L * p1, cy - L + 2 * L * p1), fill=(214, 74, 64, 255), width=24)
+                if p2 > 0: d.line((cx + L, cy - L, cx + L - 2 * L * p2, cy - L + 2 * L * p2), fill=(214, 74, 64, 255), width=24)
+            return
         if tp == 'foto':
             im = self.card(v['foto'], v.get('w', 620), v.get('h', 440))
             paste_center(lay, im, cx + (1 - a_in) * v.get('dx', 0), cy + (1 - a_in) * 120, .85 + .15 * a_in + .03 * lt / max(dur, .1), v.get('rot', -3) * a_in, min(1, a_in) * fade)
