@@ -1,6 +1,7 @@
 {
  "fim": 46.0,
  "cta_desde": 42.0,
+ "assinatura_y": 1096,
  "selo": "INVASÃO · EP. 1",
  "audio": "conteudo/redes/reels/audio/invasao-ep1-ritmo-v3.m4a",
  "fontes": [
@@ -118,7 +119,7 @@
    "t": 30.4,
    "txt": "*Repara.*",
    "tam": 170,
-   "y": 860
+   "y": 470
   },
   {
    "t": 31.2,
@@ -158,14 +159,14 @@
   {
    "t": 42.0,
    "txt": "Comenta *INCIDENTE* que eu te mando o roteiro.",
-   "tam": 76,
-   "y": 420
+   "tam": 72,
+   "y": 370
   },
   {
    "t": 44.4,
    "txt": "E segue: o próximo episódio *já vem aí.*",
-   "tam": 76,
-   "y": 420
+   "tam": 72,
+   "y": 370
   }
  ],
  "cenas": [
@@ -755,13 +756,26 @@
    "fala": 21,
    "fundo": {
     "tipo": "reticula",
-    "cor": "azul"
+    "cor": "ouro"
    },
    "cam": [
     1,
-    1.1
+    1.08
    ],
-   "els": []
+   "els": [
+    {
+     "tipo": "png",
+     "t": "f21",
+     "png": "socios/azul-apontando.png",
+     "w": 720,
+     "x": 500,
+     "y": 1400,
+     "borda": 12,
+     "entra": "sobe",
+     "ed": 0.28,
+     "impacto": 1
+    }
+   ]
   },
   {
    "fala": 22,
@@ -821,19 +835,19 @@
     {
      "tipo": "predio",
      "t": "f24",
-     "x": 480,
-     "y": 1040,
+     "x": 400,
+     "y": 1060,
      "rot": -1,
      "entra": "sobe"
     },
     {
      "tipo": "png",
-     "t": "f24+0.35",
-     "png": "invasao-ep1/homem.png",
-     "w": 230,
-     "x": 800,
-     "y": 1260,
-     "ganho": 1.9,
+     "t": "f24+0.3",
+     "png": "socios/dupla-celular.png",
+     "w": 800,
+     "x": 600,
+     "y": 1330,
+     "borda": 12,
      "entra": "dir"
     },
     {
@@ -841,24 +855,10 @@
      "t": "f24+0.6",
      "txt": "sua empresa",
      "tam": 60,
-     "x": 480,
-     "y": 690,
+     "x": 300,
+     "y": 760,
      "rot": -3,
      "cor": "ouro"
-    },
-    {
-     "tipo": "seta",
-     "t": "f24+0.8",
-     "de": [
-      860,
-      890
-     ],
-     "para": [
-      800,
-      1000
-     ],
-     "curva": -0.2,
-     "dur": 0.25
     }
    ]
   },
@@ -984,20 +984,48 @@
    ],
    "els": [
     {
+     "tipo": "png",
+     "t": "f29+0.1",
+     "png": "socios/marinho-bracos.png",
+     "w": 440,
+     "x": 760,
+     "y": 1130,
+     "borda": 11,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "png",
+     "t": "f29+0.2",
+     "png": "socios/azul-bracos.png",
+     "w": 440,
+     "x": 330,
+     "y": 1125,
+     "borda": 11,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "painel",
+     "t": -1,
+     "h": 950,
+     "x": 540,
+     "y": 1512,
+     "boil": false
+    },
+    {
      "tipo": "balao",
-     "t": "f29+0.3",
+     "t": "f29+0.4",
      "txt": "INCIDENTE",
      "x": 540,
-     "y": 800,
+     "y": 585,
      "rot": -2,
-     "dur": 0.9
+     "dur": 0.8
     },
     {
      "tipo": "estrela",
      "t": "f30+0.1",
-     "x": 900,
-     "y": 700,
-     "sz": 150
+     "x": 905,
+     "y": 560,
+     "sz": 120
     }
    ]
   }

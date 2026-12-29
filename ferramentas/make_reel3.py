@@ -198,6 +198,13 @@ def balao(txt, n):
     return sombra(im)
 
 @lru_cache(None)
+def painel(h):
+    """Faixa de papel azul-noite rasgada em cima, para assentar pessoas e receber a assinatura final."""
+    w = W + 80; r = random.Random(12); im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); topo = [(w * i / 70, 16 + r.uniform(-9, 9) + math.sin(i * .6) * 7) for i in range(71)]
+    ImageDraw.Draw(im).polygon(topo + [(w, h), (0, h)], fill=(246, 240, 228, 255)); m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).polygon([(x, y + 15 + r.uniform(0, 7)) for x, y in topo] + [(w, h), (0, h)], fill=255)
+    im.paste(textura(w, h, NAVY, 14, 5), (0, 0), m); return sombra(im, 14, (0, -6), 130)
+
+@lru_cache(None)
 def estrela(sz=170):
     im = Image.new('RGBA', (sz, sz), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = sz / 2
     for k in range(6): a = math.radians(k * 30); d.line((c - math.cos(a) * c * .92, c - math.sin(a) * c * .92, c + math.cos(a) * c * .92, c + math.sin(a) * c * .92), fill=GOLD, width=int(sz * .07))
@@ -376,6 +383,7 @@ class Reel:
         elif tp == 'predio': im = predio()
         elif tp == 'codigo': im = codigo()
         elif tp == 'checklist': im = checklist(tuple(e['itens']), sum(t >= s.T(q) for q in e['marcas']))
+        elif tp == 'painel': im = painel(e['h'])
         elif tp == 'balao': im = balao(e['txt'], int(clamp((lt - .3) / e.get('dur', .9)) * len(e['txt'])))
         else: raise ValueError(tp)
         en = e.get('entra', 'cola'); p = back(lt / e.get('ed', .36))
@@ -451,7 +459,7 @@ class Reel:
             lg = Image.open(os.path.join(ROOT, 'ferramentas/marca/logo-claro.png')).convert('RGBA'); lg = lg.resize((250, int(250 * lg.height / lg.width)), Image.LANCZOS); lay.alpha_composite(lg, ((W - 250) // 2, 0)); y = lg.height + 34
             for l, f, c in [(q, inter('Medium', 28), (225, 228, 236)) for q in g['fontes']] + [(q, inter('SemiBold', 28), WHITE) for q in OAB] + [('Casos reais, explicados. @reisestevesadvogados', inter('Bold', 33), GOLD)]:
                 d.text((W / 2, y), l, font=f, fill=c, anchor='mm'); y += 44
-            lay.putalpha(lay.getchannel('A').point(lambda v: v * a // 255)); L.alpha_composite(lay, (0, 1040))
+            lay.putalpha(lay.getchannel('A').point(lambda v: v * a // 255)); L.alpha_composite(lay, (0, g.get('assinatura_y', 1040)))
         else: L.alpha_composite(etiqueta(g['selo'], 34, 'azul'), (SAFE_X - 38, SAFE_T - 72))
 
 def render(cfgp, a, b, out):

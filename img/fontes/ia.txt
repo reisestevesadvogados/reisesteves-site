@@ -25,3 +25,9 @@ invasao-ep1/saida-do-bar.jpg
 invasao-ep1/rua-vazia.jpg
 invasao-ep1/homem.png
 invasao-ep1/dupla.png
+# retratos dos sócios gerados por IA, enviados pelo Dr. Murilo em 29/12
+socios/azul-apontando.png
+socios/azul-bracos.png
+socios/azul-celular.png
+socios/marinho-bracos.png
+socios/dupla-celular.png
