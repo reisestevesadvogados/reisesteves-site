@@ -15,8 +15,8 @@ Atualizado em 29/12/2026.
 - **Narração recebida e montada em 29/12 (54 s).** Voz tratada, trilha própria e sons sintetizados, sem custo: `audio/invasao-ep1-narrado.m4a`. Na gravação saiu "Dois dias depois"; o "Dois" foi cortado (ataque em 30/6, prisão em 3/7/2025). Roteiro na tela ajustado ao que foi falado.
 - Áudio refeito em 29/12 (pedido: sem ruído nem eco): UVR DeEcho-DeReverb + DeepFilterNet na gravação original, compressão leve, trilha macia sem chiado, sons de papel quase imperceptíveis. Receita para os próximos episódios: `audio/invasao-ep1-montagem-voz.py`. "Repara" com foto séria e pausa natural; foto apontando foi para "Comenta INCIDENTE".
 - **PUBLICADO em 29/12/2026 no Instagram (@reisestevesadvogados)**, aprovado pelo Dr. Murilo. Media id 18183660478448930; capa `2026-12-29-invasao-ep1-capa.jpg`; is_ai_generated true. A legenda apresenta a série "Casos reais, explicados.".
-- Guia para quem comentar INCIDENTE: doc "Incidente digital: o roteiro das primeiras 72 horas" (https://claude.ai/artifact/6GYSBwahhWwz4qiFH9hJFq), versão ilustrada em PDF (7 páginas) publicada em 29/12 com autorização do Dr. Murilo: https://reisesteves.com.br/guias/roteiro-72-horas.pdf. Automação de direct (INCIDENTE) a ser criada pelo Dr. Murilo no Muse ou no Meta Business Suite.
-- **Falta:** TikTok (à mão, pelo Dr. Murilo); automação do direct; responder comentários.
+- Guia para quem comentar INCIDENTE: doc "Incidente digital: o roteiro das primeiras 72 horas" (https://claude.ai/artifact/6GYSBwahhWwz4qiFH9hJFq), versão ilustrada em PDF (7 páginas) publicada em 29/12 com autorização do Dr. Murilo: https://reisesteves.com.br/guias/roteiro-72-horas.pdf. Automação de direct ATIVA desde 29/12 no Meta Business Suite ("INCIDENTE - Roteiro 72 horas", só Instagram, vale para comentários em qualquer post).
+- **Falta:** TikTok (à mão, pelo Dr. Murilo); testar a automação com outra conta; responder comentários.
 - Palavra-chave: INCIDENTE · produto ligado: Kit LGPD e Resposta a Incidente.
 
 ## Fila (roteiros já discutidos)
