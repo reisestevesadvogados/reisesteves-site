@@ -1,6 +1,6 @@
 {
- "fim": 54.05,
- "cta_desde": 47.495,
+ "fim": 53.86,
+ "cta_desde": 47.295,
  "assinatura_y": 1096,
  "selo": "INVASÃO · EP. 1",
  "audio": "conteudo/redes/reels/audio/invasao-ep1-narrado.m4a",
@@ -136,48 +136,48 @@
    "voz": 2.1
   },
   {
-   "t": 33.235,
+   "t": 33.035,
    "txt": "*Repara.*",
    "tam": 170,
    "y": 470,
    "voz": 0.63
   },
   {
-   "t": 34.195,
+   "t": 33.995,
    "txt": "Ninguém quebrou um *código.*",
    "voz": 1.36
   },
   {
-   "t": 35.755,
+   "t": 35.555,
    "txt": "Quebraram uma *pessoa.*",
    "tam": 92,
    "voz": 1.38
   },
   {
-   "t": 37.365,
+   "t": 37.165,
    "txt": "Isso pode acontecer na *sua empresa.*",
    "voz": 2.05
   },
   {
-   "t": 39.625,
+   "t": 39.425,
    "txt": "Quem acessa *o quê.*",
    "tam": 92,
    "voz": 1.11
   },
   {
-   "t": 40.885,
+   "t": 40.685,
    "txt": "Contratos de *sigilo.*",
    "tam": 92,
    "voz": 1.24
   },
   {
-   "t": 42.295,
+   "t": 42.095,
    "txt": "Plano para as primeiras *72 horas.*",
    "tam": 80,
    "voz": 2.09
   },
   {
-   "t": 44.635,
+   "t": 44.435,
    "txt": "O maior ataque ao Pix… começou na porta de um *bar.*",
    "tam": 70,
    "y": 440,
@@ -185,14 +185,14 @@
    "voz": 2.47
   },
   {
-   "t": 47.495,
+   "t": 47.295,
    "txt": "Comenta *INCIDENTE* que eu te mando o roteiro.",
    "tam": 72,
    "y": 370,
    "voz": 2.38
   },
   {
-   "t": 50.055,
+   "t": 49.855,
    "txt": "E segue: o próximo episódio *já vem aí.*",
    "tam": 72,
    "y": 370,
@@ -797,14 +797,13 @@
     {
      "tipo": "png",
      "t": "f21",
-     "png": "socios/azul-apontando.png",
-     "w": 720,
-     "x": 500,
-     "y": 1400,
-     "borda": 12,
-     "entra": "sobe",
-     "ed": 0.28,
-     "impacto": 1
+     "png": "socios/azul-bracos.png",
+     "w": 880,
+     "x": 540,
+     "y": 1410,
+     "borda": 13,
+     "vz": 0.05,
+     "boil": false
     }
    ]
   },
@@ -1016,7 +1015,48 @@
    "els": [
     {
      "tipo": "png",
-     "t": "f29+0.1",
+     "t": "f29+0.05",
+     "png": "socios/azul-apontando.png",
+     "w": 540,
+     "x": 330,
+     "y": 1125,
+     "borda": 11,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "painel",
+     "t": -1,
+     "h": 950,
+     "x": 540,
+     "y": 1512,
+     "boil": false
+    },
+    {
+     "tipo": "balao",
+     "t": "f29+0.3",
+     "txt": "INCIDENTE",
+     "x": 765,
+     "y": 800,
+     "rot": -3,
+     "dur": 0.6,
+     "esc": 0.92
+    }
+   ]
+  },
+  {
+   "fala": 30,
+   "fundo": {
+    "tipo": "reticula",
+    "cor": "azul"
+   },
+   "cam": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "tipo": "png",
+     "t": "f30",
      "png": "socios/marinho-bracos.png",
      "w": 440,
      "x": 760,
@@ -1026,7 +1066,7 @@
     },
     {
      "tipo": "png",
-     "t": "f29+0.2",
+     "t": "f30+0.08",
      "png": "socios/azul-bracos.png",
      "w": 440,
      "x": 330,
@@ -1044,7 +1084,7 @@
     },
     {
      "tipo": "balao",
-     "t": "f29+0.4",
+     "t": -1,
      "txt": "INCIDENTE",
      "x": 540,
      "y": 585,

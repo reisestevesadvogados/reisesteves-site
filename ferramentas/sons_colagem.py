@@ -20,12 +20,13 @@ def poe(s, t):
     i = int(max(0, t) * SR)
     if i < N: q = s[:len(m) - i]; m[i:i + len(q)] += q
 for k, c in enumerate(r.cenas):
-    if k: poe(papel() if c.get('trans') == 'rasgo' else batida(), c['t'] - .04)
+    if k and c.get('trans'): poe(papel(), c['t'] - .04)
     for e in c.get('els', []):
         if e['_t'] < 0: continue
         if e.get('impacto'): poe(batida(), e['_t'] + .1)
         elif e['tipo'] in ('circulo', 'seta', 'risco', 'xis', 'linha'): poe(caneta(e.get('dur', .4)), e['_t'])
         else: poe(pousa(), e['_t'] + .06)
+m = sosfilt(butter(2, 3200, 'low', fs=SR, output='sos'), m)   # sem chiado agudo sobre a voz
 m = m[:N] * vol; base = np.zeros((N, 2))
 if ent != '-':
     w = tempfile.mktemp('.wav'); subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', ent, '-ar', str(SR), '-ac', '2', w]); a = wavfile.read(w)[1] / 32768; base[:min(N, len(a))] = a[:N]
