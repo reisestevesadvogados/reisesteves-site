@@ -1,0 +1,2 @@
+
+mapa-brasil.svg: MapSVG (mapsvg.com), via @svg-maps/brazil, licença CC BY 4.0. Citar na tela final ou na legenda.

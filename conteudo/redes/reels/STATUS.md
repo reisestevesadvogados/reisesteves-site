@@ -9,6 +9,8 @@ Atualizado em 29/12/2026.
 - Roteiro com ritmo: `conteudo/redes/reels/2026-12-28-invasao-ep1-teste-ritmo.json` (o texto dos beats é o texto narrado).
 - Teste de ritmo v2 aprovado para referência: `img/redes/reels/2026-12-28-invasao-ep1-teste-ritmo.mp4` (trilha sintética, sem custo).
 - Imagens recebidas (IA, 28/12): `img/fontes/invasao-ep1/` — saida-do-bar, aliciamento, data-center, viatura-luzes (cenas); envelope, chips, cracha, post-it, cofre, algemas (recortes .png).
+- **Versão em colagem (29/12, pedido do Dr. Murilo: mais fundos, formato certo, recortes estilo Vox): aguardando aprovação.** Configuração: `conteudo/redes/reels/2026-12-29-invasao-ep1-colagem.json`; motor novo: `ferramentas/make_reel3.py`; sons: `ferramentas/sons_colagem.py` (tudo local, sem custo). O MP4 não foi para o repositório porque ainda não foi aprovado; para gerar de novo, rode `python3 ferramentas/make_reel3.py` com a configuração.
+- Correções de fato (29/12): o ataque foi na madrugada de 30 de JUNHO de 2025, não em julho (Tribuna do Norte, LACNIC, Baguete). Os R$ 15 mil não foram só pela senha: R$ 5 mil pelo acesso e R$ 10 mil para ajudar no sistema; por isso "Por quinze mil". O JSON do teste de ritmo v2 ainda tem o texto antigo: não narrar por ele.
 - **Falta:** narração do Dr. Murilo e gancho em vídeo (essenciais); fotos dele apontando, de braços cruzados e olhando o celular (recomendadas); prancheta e cadeado (opcionais, hoje desenhados).
 - Palavra-chave: INCIDENTE · produto ligado: Kit LGPD e Resposta a Incidente.
 

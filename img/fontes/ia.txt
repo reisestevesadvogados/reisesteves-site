@@ -20,3 +20,8 @@ invasao-ep1/cracha.jpg
 invasao-ep1/chips.jpg
 invasao-ep1/aliciamento.jpg
 invasao-ep1/saida-do-bar.jpg
+
+# derivadas das imagens de IA acima (recortes e fundo sem a figura)
+invasao-ep1/rua-vazia.jpg
+invasao-ep1/homem.png
+invasao-ep1/dupla.png

@@ -1,0 +1,1005 @@
+{
+ "fim": 46.0,
+ "cta_desde": 42.0,
+ "selo": "INVASÃO · EP. 1",
+ "audio": "conteudo/redes/reels/audio/invasao-ep1-ritmo-v3.m4a",
+ "fontes": [
+  "Caso público, 2025. Fontes: CNN Brasil, Gazeta do Povo,",
+  "InfoMoney e Metrópoles. Mapa: MapSVG (CC BY 4.0).",
+  "Conteúdo informativo. Cada caso exige análise individual."
+ ],
+ "falas": [
+  {
+   "t": 0,
+   "txt": "R$ 15 mil derrubaram *R$ 500 milhões.*",
+   "tam": 104,
+   "y": 470
+  },
+  {
+   "t": 2.4,
+   "txt": "Março de *2025.*",
+   "tam": 96,
+   "faixa": 1
+  },
+  {
+   "t": 3.6,
+   "txt": "Um técnico de TI sai de um bar em *São Paulo.*",
+   "tam": 80,
+   "faixa": 1
+  },
+  {
+   "t": 5.6,
+   "txt": "Um desconhecido se *aproxima.*"
+  },
+  {
+   "t": 7.0,
+   "txt": "Sabe onde ele *trabalha.*"
+  },
+  {
+   "t": 8.4,
+   "txt": "E faz uma *proposta.*"
+  },
+  {
+   "t": 9.4,
+   "txt": "A senha dele… por *dinheiro.*"
+  },
+  {
+   "t": 11.2,
+   "txt": "Cinco *mil.*",
+   "tam": 104
+  },
+  {
+   "t": 12.2,
+   "txt": "Depois, mais *dez.*",
+   "tam": 104
+  },
+  {
+   "t": 13.4,
+   "txt": "*Quinze mil reais.*",
+   "tam": 112
+  },
+  {
+   "t": 14.6,
+   "txt": "Segundo a *polícia.*"
+  },
+  {
+   "t": 15.6,
+   "txt": "Trinta de *junho.*",
+   "tam": 112
+  },
+  {
+   "t": 16.4,
+   "txt": "Criminosos usam esse acesso para entrar no sistema que liga bancos ao *Pix.*",
+   "tam": 72,
+   "y": 465
+  },
+  {
+   "t": 19.2,
+   "txt": "Contas *reserva.*",
+   "tam": 104
+  },
+  {
+   "t": 20.4,
+   "txt": "Só de *uma* delas…",
+   "tam": 92
+  },
+  {
+   "t": 21.4,
+   "txt": "mais de *quinhentos milhões.*",
+   "tam": 88,
+   "faixa": 1
+  },
+  {
+   "t": 23.8,
+   "txt": ""
+  },
+  {
+   "t": 24.4,
+   "txt": "*Quinhentos milhões.*",
+   "tam": 110,
+   "faixa": 1
+  },
+  {
+   "t": 25.8,
+   "txt": "Por *quinze mil.*",
+   "tam": 112,
+   "faixa": 1
+  },
+  {
+   "t": 27.6,
+   "txt": "Dias depois, ele é *preso.*"
+  },
+  {
+   "t": 28.9,
+   "txt": "A defesa diz que ele foi *manipulado.*",
+   "tam": 80
+  },
+  {
+   "t": 30.4,
+   "txt": "*Repara.*",
+   "tam": 170,
+   "y": 860
+  },
+  {
+   "t": 31.2,
+   "txt": "Ninguém quebrou um *código.*"
+  },
+  {
+   "t": 32.6,
+   "txt": "Quebraram uma *pessoa.*",
+   "tam": 92
+  },
+  {
+   "t": 34.0,
+   "txt": "Isso pode acontecer na *sua empresa.*"
+  },
+  {
+   "t": 35.6,
+   "txt": "Quem acessa *o quê.*",
+   "tam": 92
+  },
+  {
+   "t": 36.8,
+   "txt": "Contrato de *sigilo.*",
+   "tam": 92
+  },
+  {
+   "t": 38.0,
+   "txt": "Plano para as primeiras *72 horas.*",
+   "tam": 80
+  },
+  {
+   "t": 39.6,
+   "txt": "O maior ataque ao Pix… começou na porta de um *bar.*",
+   "tam": 70,
+   "y": 440,
+   "papel": false
+  },
+  {
+   "t": 42.0,
+   "txt": "Comenta *INCIDENTE* que eu te mando o roteiro.",
+   "tam": 76,
+   "y": 420
+  },
+  {
+   "t": 44.4,
+   "txt": "E segue: o próximo episódio *já vem aí.*",
+   "tam": 76,
+   "y": 420
+  }
+ ],
+ "cenas": [
+  {
+   "fala": 0,
+   "fundo": {
+    "tipo": "foto",
+    "foto": "invasao-ep1/rua-vazia.jpg",
+    "blur": 5,
+    "brilho": 0.95
+   },
+   "cam": [
+    1.0,
+    1.1
+   ],
+   "els": [
+    {
+     "tipo": "png",
+     "t": -1,
+     "png": "invasao-ep1/homem.png",
+     "w": 500,
+     "x": 500,
+     "y": 1300,
+     "ganho": 1.7,
+     "borda": 8,
+     "vx": 22,
+     "vz": 0.05
+    }
+   ]
+  },
+  {
+   "fala": 1,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "mapa",
+    "dur": 2.2,
+    "alvo": [
+     0.36,
+     0.55
+    ]
+   },
+   "cam": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "tipo": "folhinha",
+     "t": "f1+0.1",
+     "mes": "MARÇO",
+     "dia": "2025",
+     "ano": "São Paulo, SP",
+     "x": 540,
+     "y": 820,
+     "rot": -5,
+     "ate": "f2+0.1",
+     "impacto": 1
+    },
+    {
+     "tipo": "circulo",
+     "t": "f2+0.5",
+     "x": 390,
+     "y": 1050,
+     "rx": 250,
+     "ry": 200,
+     "dur": 0.5
+    },
+    {
+     "tipo": "png",
+     "t": "f2+0.25",
+     "png": "invasao-ep1/homem.png",
+     "w": 400,
+     "x": 760,
+     "y": 1110,
+     "ganho": 1.9,
+     "borda": 10,
+     "entra": "dir"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f2+0.8",
+     "txt": "técnico de TI",
+     "x": 720,
+     "y": 1470,
+     "rot": -3,
+     "cor": "azul"
+    }
+   ]
+  },
+  {
+   "fala": 3,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "foto",
+    "foto": "invasao-ep1/aliciamento.jpg",
+    "blur": 16,
+    "brilho": 1.5
+   },
+   "cam": [
+    1,
+    1.06
+   ],
+   "els": [
+    {
+     "tipo": "png",
+     "t": "f3",
+     "png": "invasao-ep1/dupla.png",
+     "w": 760,
+     "x": 540,
+     "y": 1210,
+     "ganho": 1.8,
+     "borda": 11,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "circulo",
+     "t": "f3+0.55",
+     "x": 390,
+     "y": 795,
+     "rx": 140,
+     "ry": 160,
+     "dur": 0.35
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f3+0.8",
+     "txt": "desconhecido",
+     "x": 250,
+     "y": 1025,
+     "rot": -5,
+     "cor": "verm"
+    },
+    {
+     "tipo": "png",
+     "t": "f4+0.05",
+     "png": "invasao-ep1/cracha.png",
+     "w": 330,
+     "x": 790,
+     "y": 1080,
+     "rot": 9,
+     "entra": "cai",
+     "impacto": 1
+    },
+    {
+     "tipo": "seta",
+     "t": "f4+0.5",
+     "de": [
+      470,
+      1400
+     ],
+     "para": [
+      640,
+      1270
+     ],
+     "curva": 0.25,
+     "cor": "branco",
+     "larg": 10,
+     "dur": 0.3
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f4+0.45",
+     "txt": "funcionário",
+     "x": 330,
+     "y": 1445,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "fala": 6,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "prancheta"
+   },
+   "cam": [
+    1,
+    1.04
+   ],
+   "els": [
+    {
+     "tipo": "login",
+     "t": "f6",
+     "x": 540,
+     "y": 900,
+     "rot": -2,
+     "entra": "sobe",
+     "dur": 0.9,
+     "ate": "f7+0.1"
+    },
+    {
+     "tipo": "png",
+     "t": "f6+0.75",
+     "png": "invasao-ep1/post-it.png",
+     "w": 420,
+     "x": 760,
+     "y": 1230,
+     "rot": 6,
+     "ate": "f7",
+     "impacto": 1
+    },
+    {
+     "tipo": "png",
+     "t": "f7+0.02",
+     "png": "invasao-ep1/envelope.png",
+     "w": 640,
+     "x": 400,
+     "y": 850,
+     "rot": -4,
+     "entra": "esq",
+     "impacto": 1
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f7+0.3",
+     "txt": "R$ 5 mil",
+     "tam": 74,
+     "x": 330,
+     "y": 1130,
+     "rot": -4,
+     "cor": "ouro"
+    },
+    {
+     "tipo": "png",
+     "t": "f8+0.02",
+     "png": "invasao-ep1/envelope.png",
+     "w": 700,
+     "x": 660,
+     "y": 1150,
+     "rot": 14,
+     "entra": "dir",
+     "impacto": 1
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f8+0.35",
+     "txt": "+ R$ 10 mil",
+     "tam": 74,
+     "x": 690,
+     "y": 1400,
+     "rot": 4,
+     "cor": "ouro"
+    },
+    {
+     "tipo": "contador",
+     "t": "f9",
+     "de": 5000,
+     "para": 15000,
+     "dur": 0.6,
+     "x": 540,
+     "y": 960,
+     "tam": 120,
+     "rot": -3
+    },
+    {
+     "tipo": "risco",
+     "t": "f9+0.55",
+     "de": [
+      230,
+      1080
+     ],
+     "para": [
+      860,
+      1050
+     ],
+     "larg": 11,
+     "dur": 0.3
+    },
+    {
+     "tipo": "carimbo",
+     "t": "f10+0.1",
+     "txt": "SEGUNDO A POLÍCIA",
+     "tam": 78,
+     "x": 540,
+     "y": 690,
+     "rot": -5,
+     "papel": true,
+     "impacto": 1
+    }
+   ]
+  },
+  {
+   "fala": 11,
+   "fundo": {
+    "tipo": "reticula",
+    "cor": "ouro"
+   },
+   "cam": [
+    1,
+    1.08
+   ],
+   "els": [
+    {
+     "tipo": "folhinha",
+     "t": "f11",
+     "mes": "JUNHO",
+     "dia": "30",
+     "ano": "madrugada",
+     "x": 540,
+     "y": 920,
+     "esc": 1.5,
+     "rot": -4,
+     "impacto": 1
+    }
+   ]
+  },
+  {
+   "fala": 12,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "foto",
+    "foto": "invasao-ep1/data-center.jpg",
+    "brilho": 1.25
+   },
+   "cam": [
+    1,
+    1.07
+   ],
+   "els": [
+    {
+     "tipo": "etiqueta",
+     "t": "f12+0.3",
+     "txt": "BANCOS",
+     "tam": 64,
+     "x": 250,
+     "y": 800,
+     "rot": -3
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f12+0.55",
+     "txt": "SISTEMA",
+     "tam": 74,
+     "x": 540,
+     "y": 1060,
+     "rot": 2,
+     "cor": "ouro"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f12+0.8",
+     "txt": "PIX",
+     "tam": 64,
+     "x": 830,
+     "y": 800,
+     "rot": 4
+    },
+    {
+     "tipo": "linha",
+     "t": "f12+0.7",
+     "de": [
+      270,
+      860
+     ],
+     "para": [
+      430,
+      1000
+     ],
+     "cor": "branco",
+     "larg": 8,
+     "dur": 0.25
+    },
+    {
+     "tipo": "linha",
+     "t": "f12+0.95",
+     "de": [
+      650,
+      1000
+     ],
+     "para": [
+      810,
+      860
+     ],
+     "cor": "branco",
+     "larg": 8,
+     "dur": 0.25
+    },
+    {
+     "tipo": "png",
+     "t": "f12+1.35",
+     "png": "invasao-ep1/post-it.png",
+     "w": 300,
+     "x": 270,
+     "y": 1350,
+     "rot": -8,
+     "entra": "esq",
+     "impacto": 1
+    },
+    {
+     "tipo": "seta",
+     "t": "f12+1.7",
+     "de": [
+      430,
+      1330
+     ],
+     "para": [
+      540,
+      1150
+     ],
+     "curva": 0.25,
+     "dur": 0.35
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f12+2.0",
+     "txt": "acesso vendido",
+     "tam": 46,
+     "x": 640,
+     "y": 1340,
+     "rot": 3,
+     "cor": "verm"
+    }
+   ]
+  },
+  {
+   "fala": 13,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "reticula",
+    "cor": "creme"
+   },
+   "cam": [
+    1,
+    1.12
+   ],
+   "els": [
+    {
+     "tipo": "png",
+     "t": "f13",
+     "png": "invasao-ep1/cofre.png",
+     "w": 560,
+     "x": 300,
+     "y": 870,
+     "rot": -3,
+     "entra": "esq"
+    },
+    {
+     "tipo": "png",
+     "t": "f13+0.15",
+     "png": "invasao-ep1/cofre.png",
+     "w": 560,
+     "x": 800,
+     "y": 900,
+     "rot": 3,
+     "entra": "dir"
+    },
+    {
+     "tipo": "png",
+     "t": "f13+0.35",
+     "png": "invasao-ep1/cofre.png",
+     "w": 640,
+     "x": 540,
+     "y": 1140,
+     "entra": "sobe",
+     "impacto": 1
+    },
+    {
+     "tipo": "circulo",
+     "t": "f14+0.15",
+     "x": 540,
+     "y": 1140,
+     "rx": 370,
+     "ry": 360,
+     "dur": 0.45,
+     "larg": 14
+    }
+   ]
+  },
+  {
+   "fala": 15,
+   "fundo": {
+    "tipo": "quadrados",
+    "dur": 2.3,
+    "volta": [
+     4.3,
+     1.0
+    ]
+   },
+   "cam": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "tipo": "etiqueta",
+     "t": 21.42,
+     "txt": "1 quadrado = R$ 15 mil",
+     "tam": 52,
+     "x": 540,
+     "y": 1330,
+     "rot": -2,
+     "ate": 22.4
+    },
+    {
+     "tipo": "contador",
+     "t": 22.2,
+     "de": 15000,
+     "para": 500000000,
+     "dur": 1.3,
+     "x": 540,
+     "y": 1000,
+     "tam": 92,
+     "rot": -2,
+     "ate": "f17"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f17+0.2",
+     "txt": "33.333 vezes o valor pago",
+     "tam": 56,
+     "x": 540,
+     "y": 1060,
+     "rot": -2,
+     "ate": "f18"
+    },
+    {
+     "tipo": "circulo",
+     "t": "f18+0.95",
+     "x": 540,
+     "y": 1075,
+     "rx": 190,
+     "ry": 190,
+     "larg": 15,
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "fala": 19,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "foto",
+    "foto": "invasao-ep1/viatura-luzes.jpg",
+    "brilho": 1.7
+   },
+   "cam": [
+    1,
+    1.08
+   ],
+   "els": [
+    {
+     "tipo": "png",
+     "t": "f19+0.1",
+     "png": "invasao-ep1/algemas.png",
+     "w": 880,
+     "x": 540,
+     "y": 950,
+     "rot": -8,
+     "entra": "cai",
+     "impacto": 1,
+     "ate": "f20+0.1"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f19+0.6",
+     "txt": "SUSPEITO",
+     "tam": 64,
+     "x": 540,
+     "y": 1300,
+     "rot": -3,
+     "ate": "f20+0.1"
+    },
+    {
+     "tipo": "png",
+     "t": "f20+0.1",
+     "png": "invasao-ep1/dupla.png",
+     "w": 680,
+     "x": 540,
+     "y": 1170,
+     "pb": true,
+     "ganho": 1.9,
+     "borda": 11,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f20+0.5",
+     "txt": "versão da defesa",
+     "tam": 56,
+     "x": 540,
+     "y": 1420,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "fala": 21,
+   "fundo": {
+    "tipo": "reticula",
+    "cor": "azul"
+   },
+   "cam": [
+    1,
+    1.1
+   ],
+   "els": []
+  },
+  {
+   "fala": 22,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "prancheta"
+   },
+   "cam": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "tipo": "codigo",
+     "t": "f22",
+     "x": 540,
+     "y": 960,
+     "rot": -2,
+     "entra": "sobe",
+     "ate": "f23"
+    },
+    {
+     "tipo": "carimbo",
+     "t": "f22+0.55",
+     "txt": "INTACTO",
+     "papel": true,
+     "tam": 120,
+     "x": 540,
+     "y": 980,
+     "rot": -9,
+     "impacto": 1,
+     "ate": "f23"
+    },
+    {
+     "tipo": "rasgado",
+     "t": "f23",
+     "png": "invasao-ep1/cracha.png",
+     "w": 450,
+     "x": 520,
+     "y": 1060,
+     "rot": -6,
+     "atraso": 0.45
+    }
+   ]
+  },
+  {
+   "fala": 24,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "papel"
+   },
+   "cam": [
+    1,
+    1.06
+   ],
+   "els": [
+    {
+     "tipo": "predio",
+     "t": "f24",
+     "x": 480,
+     "y": 1040,
+     "rot": -1,
+     "entra": "sobe"
+    },
+    {
+     "tipo": "png",
+     "t": "f24+0.35",
+     "png": "invasao-ep1/homem.png",
+     "w": 230,
+     "x": 800,
+     "y": 1260,
+     "ganho": 1.9,
+     "entra": "dir"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f24+0.6",
+     "txt": "sua empresa",
+     "tam": 60,
+     "x": 480,
+     "y": 690,
+     "rot": -3,
+     "cor": "ouro"
+    },
+    {
+     "tipo": "seta",
+     "t": "f24+0.8",
+     "de": [
+      860,
+      890
+     ],
+     "para": [
+      800,
+      1000
+     ],
+     "curva": -0.2,
+     "dur": 0.25
+    }
+   ]
+  },
+  {
+   "fala": 25,
+   "fundo": {
+    "tipo": "reticula",
+    "cor": "ouro"
+   },
+   "cam": [
+    1,
+    1.05
+   ],
+   "els": [
+    {
+     "tipo": "checklist",
+     "t": "f25",
+     "itens": [
+      "Quem acessa o quê",
+      "Contrato de sigilo",
+      "Plano de 72 horas"
+     ],
+     "marcas": [
+      "f25+0.6",
+      "f26+0.6",
+      "f27+0.8"
+     ],
+     "x": 540,
+     "y": 960,
+     "rot": -1.5,
+     "entra": "sobe"
+    }
+   ]
+  },
+  {
+   "fala": 28,
+   "trans": "rasgo",
+   "cam": [
+    1,
+    1
+   ],
+   "fundo": {
+    "tipo": "mural",
+    "dur": 1.9,
+    "inicio": [
+     330,
+     720
+    ],
+    "itens": [
+     {
+      "tipo": "foto",
+      "foto": "invasao-ep1/saida-do-bar.jpg",
+      "w": 310,
+      "h": 360,
+      "fy": 0.55,
+      "x": 300,
+      "y": 830,
+      "rot": -4,
+      "py": 650,
+      "rotulo": "o bar",
+      "ry": 225
+     },
+     {
+      "tipo": "png",
+      "png": "invasao-ep1/envelope.png",
+      "w": 330,
+      "x": 800,
+      "y": 830,
+      "rot": 5,
+      "py": 720,
+      "rotulo": "R$ 15 mil",
+      "ry": 170
+     },
+     {
+      "tipo": "foto",
+      "foto": "invasao-ep1/data-center.jpg",
+      "w": 300,
+      "h": 250,
+      "x": 290,
+      "y": 1300,
+      "rot": 3,
+      "py": 1165,
+      "rotulo": "o acesso",
+      "ry": 165
+     },
+     {
+      "tipo": "ficha",
+      "l1": "+ R$ 500 mi",
+      "l2": "desviados",
+      "w": 380,
+      "h": 230,
+      "x": 780,
+      "y": 1290,
+      "rot": -4,
+      "py": 1185
+     }
+    ]
+   },
+   "els": [
+    {
+     "tipo": "circulo",
+     "t": "f28+1.75",
+     "x": 300,
+     "y": 850,
+     "rx": 235,
+     "ry": 270,
+     "cor": "ouro",
+     "larg": 13,
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "fala": 29,
+   "trans": "rasgo",
+   "fundo": {
+    "tipo": "reticula",
+    "cor": "azul"
+   },
+   "cam": [
+    1,
+    1
+   ],
+   "els": [
+    {
+     "tipo": "balao",
+     "t": "f29+0.3",
+     "txt": "INCIDENTE",
+     "x": 540,
+     "y": 800,
+     "rot": -2,
+     "dur": 0.9
+    },
+    {
+     "tipo": "estrela",
+     "t": "f30+0.1",
+     "x": 900,
+     "y": 700,
+     "sz": 150
+    }
+   ]
+  }
+ ]
+}
