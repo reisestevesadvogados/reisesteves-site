@@ -20,7 +20,7 @@ Atualizado em 29/12/2026.
 - Palavra-chave: INCIDENTE · produto ligado: Kit LGPD e Resposta a Incidente.
 
 ## Fila (roteiros já discutidos)
-1. Briga de Gigantes · "A Nike perdeu a marca. E ganhou mesmo assim." (Total 90) — fatos corrigidos em 28/12.
+1. Briga de Gigantes · Total 90 (Nike x Total90 LLC) — ROTEIRO em aprovação (29/12). NÃO usar "ganhou mesmo assim": a Nike barrou a liminar (5/6/2026, decisão escrita em 22/6), mas o caso acabou em ACORDO com termos não divulgados e pedido conjunto de extinção (28/8/2026), sem decisão final sobre a marca. Fontes: Bloomberg Law, The Fashion Law, Sportico, Nova Sports Law.
 2. Arquivo Digital · "Os golpistas sabiam tudo do seu processo" (operação PCPR, 2/12/2026).
 3. Perfil em Risco · "A advogada que virou golpista sem saber" (TJ-RN).
 4. Perfil em Risco · "Perdeu na primeira instância. Ganhou no STJ." (REsp 2.294.561/MG).
@@ -32,7 +32,7 @@ Atualizado em 29/12/2026.
 - Nada é publicado sem aprovação.
 
 ## Regra de estilo (decisão do Dr. Murilo, 29/12)
-**Todos os episódios da série "Casos reais, explicados" mantêm o estilo de colagem do Invasão EP 1** (`make_reel3.py`): mesma linguagem, letras, cores, etiquetas e assinatura final. Os outros nove estilos ficam para outros blocos de conteúdo, só quando ele pedir.
+**Todos os episódios da série "Casos reais, explicados" mantêm o estilo de colagem do Invasão EP 1** (`make_reel3.py`): mesma linguagem, letras, cores, etiquetas e assinatura final. Outras séries podem ter outro estilo da biblioteca (um estilo fixo por série), e alguns Stories podem ser animados com eles.
 
 ## Biblioteca de estilos (29/12, pedido do Dr. Murilo)
 - `ferramentas/estilos.py`: 10 estilos de animação com desenho próprio, sem custo (anime, colagem, multidao, vintage, brinquedo, quadrinhos, rabisco, corrida, caderno, floresta) e um personagem articulado, o empresário com maleta (`andar`).
