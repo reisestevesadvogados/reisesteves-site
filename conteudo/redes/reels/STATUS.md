@@ -30,3 +30,7 @@ Atualizado em 29/12/2026.
 ## Regras
 - Crédito de qualquer ferramenta só com confirmação do Dr. Murilo (custo e finalidade informados antes).
 - Nada é publicado sem aprovação.
+
+## Biblioteca de estilos (29/12, pedido do Dr. Murilo)
+- `ferramentas/estilos.py`: 10 estilos de animação com desenho próprio, sem custo (anime, colagem, multidao, vintage, brinquedo, quadrinhos, rabisco, corrida, caderno, floresta) e um personagem articulado, o empresário com maleta (`andar`).
+- Demonstração: `python3 ferramentas/estilos.py saida.mp4`. Sugestão por série: Invasão = colagem; Briga de Gigantes = quadrinhos; Perfil em Risco = multidao; Bateu o Ponto = brinquedo; Laços de Família = caderno; Arquivo Digital = rabisco ou colagem. A escolha por série ainda depende do Dr. Murilo.
