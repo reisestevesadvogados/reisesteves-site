@@ -12,7 +12,8 @@ Atualizado em 29/12/2026.
 - **Versão em colagem (29/12, pedido do Dr. Murilo: mais fundos, formato certo, recortes estilo Vox): aguardando aprovação.** Configuração: `conteudo/redes/reels/2026-12-29-invasao-ep1-colagem.json`; motor novo: `ferramentas/make_reel3.py`; sons: `ferramentas/sons_colagem.py` (tudo local, sem custo). O MP4 não foi para o repositório porque ainda não foi aprovado; para gerar de novo, rode `python3 ferramentas/make_reel3.py` com a configuração.
 - Correções de fato (29/12): o ataque foi na madrugada de 30 de JUNHO de 2025, não em julho (Tribuna do Norte, LACNIC, Baguete). Os R$ 15 mil não foram só pela senha: R$ 5 mil pelo acesso e R$ 10 mil para ajudar no sistema; por isso "Por quinze mil". O JSON do teste de ritmo v2 ainda tem o texto antigo: não narrar por ele.
 - Fotos dos sócios recebidas em 29/12 (geradas no Gemini) e recortadas em `img/fontes/socios/`: azul-apontando, azul-bracos, azul-celular, marinho-bracos, dupla-celular. Usadas em "Repara", "sua empresa" e na tela final. A sexta (terno marinho apontando) veio em 244x452, pequena demais: pedir o original. Confirmar com o Dr. Murilo quem é quem antes de pôr nome na tela.
-- **Falta:** aprovação do estilo, narração do Dr. Murilo e gancho em vídeo.
+- **Narração recebida e montada em 29/12 (54 s).** Voz tratada, trilha própria e sons sintetizados, sem custo: `audio/invasao-ep1-narrado.m4a`. Na gravação saiu "Dois dias depois"; o "Dois" foi cortado (ataque em 30/6, prisão em 3/7/2025). Roteiro na tela ajustado ao que foi falado.
+- **Falta:** aprovação final do Dr. Murilo para publicar; material "roteiro" para enviar a quem comentar INCIDENTE; gancho em vídeo (opcional). Marcar `is_ai_generated: true`.
 - Palavra-chave: INCIDENTE · produto ligado: Kit LGPD e Resposta a Incidente.
 
 ## Fila (roteiros já discutidos)

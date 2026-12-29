@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Mistura a trilha/narração com sons sintetizados (papel, impacto, caneta) nos tempos do JSON do make_reel3. Sem custo.
-Uso: python3 ferramentas/sons_colagem.py cfg.json entrada.wav|- saida.m4a [volume_dos_sons]"""
+Uso: python3 ferramentas/sons_colagem.py cfg.json entrada.wav|- saida.m4a [volume_dos_sons] [ganho_da_entrada]"""
 import json, os, subprocess, sys, tempfile
 import numpy as np
 from scipy.signal import butter, sosfilt
@@ -14,7 +14,7 @@ def papel(): n = int(.34 * SR); return banda(R.normal(0, 1, n) * (.5 + R.random(
 def batida(): n = int(.3 * SR); t = np.arange(n) / SR; return np.sin(2 * np.pi * (62 * t + 1.6 * (1 - np.exp(-t * 30)))) * np.exp(-t * 17) * .7 + banda(R.normal(0, 1, n), 700, 4500) * np.exp(-t * 60) * .5
 def pousa(): n = int(.12 * SR); return banda(R.normal(0, 1, n), 1200, 6000) * env(n, .008, 45) * .4
 def caneta(d): n = int(max(.12, d) * SR); t = np.arange(n) / SR; return banda(R.normal(0, 1, n), 2500, 8000) * (.55 + .45 * np.sin(2 * np.pi * 11 * t)) * np.minimum(1, np.minimum(t, t[::-1]) / .03) * .16
-cfg, ent, sai = sys.argv[1:4]; vol = float(sys.argv[4]) if len(sys.argv) > 4 else .5
+cfg, ent, sai = sys.argv[1:4]; vol = float(sys.argv[4]) if len(sys.argv) > 4 else .5; gan = float(sys.argv[5]) if len(sys.argv) > 5 else .8   # ganho da voz/trilha de entrada
 r = Reel(json.load(open(cfg))); N = int(r.total * SR); m = np.zeros(N + SR)
 def poe(s, t):
     i = int(max(0, t) * SR)
@@ -29,5 +29,5 @@ for k, c in enumerate(r.cenas):
 m = m[:N] * vol; base = np.zeros((N, 2))
 if ent != '-':
     w = tempfile.mktemp('.wav'); subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', ent, '-ar', str(SR), '-ac', '2', w]); a = wavfile.read(w)[1] / 32768; base[:min(N, len(a))] = a[:N]
-x = base * .8 + m[:, None]; x = np.tanh(x * 1.1); x *= .89 / max(.89, np.abs(x).max()); w = tempfile.mktemp('.wav'); wavfile.write(w, SR, (x * 32767).astype('int16'))
+x = base * gan + m[:, None]; x = np.clip(x, -1.2, 1.2); x = np.where(np.abs(x) > .75, np.sign(x) * (.75 + .17 * np.tanh((np.abs(x) - .75) / .17)), x); w = tempfile.mktemp('.wav'); wavfile.write(w, SR, (x * 32767).astype('int16'))
 os.makedirs(os.path.dirname(os.path.abspath(sai)), exist_ok=True); subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', w, '-c:a', 'aac', '-b:a', '192k', sai]); print('áudio:', sai)

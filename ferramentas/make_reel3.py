@@ -5,6 +5,7 @@ Uso: python3 ferramentas/make_reel3.py conteudo/redes/reels/<nome>.json         
      python3 ferramentas/make_reel3.py conteudo/redes/reels/<nome>.json 1.5 10 20  (prévias em /tmp/reel3_N.jpg)
      acrescente --guia para desenhar as zonas seguras do Reels/TikTok nas prévias.
 
+Nas falas, "voz" é a duração falada (s): as palavras acendem nesse ritmo.
 O JSON tem duas listas:
   "falas": [{"t": 2.4, "txt": "Março de *2025.*"}]  -> texto palavra por palavra; *itálico dourado* / marca-texto no papel
   "cenas": [{"fala": 0, "fundo": {...}, "cam": [1.0, 1.08], "trans": "rasgo", "els": [...]}]
@@ -399,7 +400,7 @@ class Reel:
     def texto(s, im, b, papel, t):
         ws = [(w, i % 2 == 1) for i, p in enumerate(b['txt'].split('*')) for w in p.split()]
         if not ws: return
-        d = ImageDraw.Draw(im); lt = t - b['t']; dur = b['fim'] - b['t']; tam = b.get('tam', 84); n = len(ws); rev = max(.2, min(dur * .6, .2 * n)); maxw = W - 2 * SAFE_X
+        d = ImageDraw.Draw(im); lt = t - b['t']; dur = b['fim'] - b['t']; tam = b.get('tam', 84); n = len(ws); rev = b['voz'] * .94 if 'voz' in b else max(.2, min(dur * .6, .2 * n)); maxw = W - 2 * SAFE_X
         F = lambda it: serif(tam * 1.2) if it else inter('Bold', tam); esp = texto_w(' ', inter('Bold', tam)); linhas = [[]]; cw = 0
         for w, it in ws:
             l = texto_w(w, F(it))

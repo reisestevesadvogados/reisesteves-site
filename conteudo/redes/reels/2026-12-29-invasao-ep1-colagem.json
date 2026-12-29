@@ -1,9 +1,9 @@
 {
- "fim": 46.0,
- "cta_desde": 42.0,
+ "fim": 54.05,
+ "cta_desde": 47.495,
  "assinatura_y": 1096,
  "selo": "INVASÃO · EP. 1",
- "audio": "conteudo/redes/reels/audio/invasao-ep1-ritmo-v3.m4a",
+ "audio": "conteudo/redes/reels/audio/invasao-ep1-narrado.m4a",
  "fontes": [
   "Caso público, 2025. Fontes: CNN Brasil, Gazeta do Povo,",
   "InfoMoney e Metrópoles. Mapa: MapSVG (CC BY 4.0).",
@@ -14,159 +14,189 @@
    "t": 0,
    "txt": "R$ 15 mil derrubaram *R$ 500 milhões.*",
    "tam": 104,
-   "y": 470
+   "y": 470,
+   "voz": 1.0
   },
   {
-   "t": 2.4,
+   "t": 2.91,
    "txt": "Março de *2025.*",
    "tam": 96,
-   "faixa": 1
+   "faixa": 1,
+   "voz": 1.51
   },
   {
-   "t": 3.6,
+   "t": 4.62,
    "txt": "Um técnico de TI sai de um bar em *São Paulo.*",
    "tam": 80,
-   "faixa": 1
+   "faixa": 1,
+   "voz": 2.29
   },
   {
-   "t": 5.6,
-   "txt": "Um desconhecido se *aproxima.*"
+   "t": 7.13,
+   "txt": "Um desconhecido se *aproxima.*",
+   "voz": 1.47
   },
   {
-   "t": 7.0,
-   "txt": "Sabe onde ele *trabalha.*"
+   "t": 8.8,
+   "txt": "Sabe onde ele *trabalha.*",
+   "voz": 1.17
   },
   {
-   "t": 8.4,
-   "txt": "E faz uma *proposta.*"
+   "t": 10.2,
+   "txt": "E faz uma *proposta.*",
+   "voz": 1.15
   },
   {
-   "t": 9.4,
-   "txt": "A senha dele… por *dinheiro.*"
+   "t": 11.6,
+   "txt": "A senha dele… por *dinheiro.*",
+   "voz": 1.71
   },
   {
-   "t": 11.2,
+   "t": 13.65,
    "txt": "Cinco *mil.*",
-   "tam": 104
+   "tam": 104,
+   "voz": 0.652
   },
   {
-   "t": 12.2,
+   "t": 14.302,
    "txt": "Depois, mais *dez.*",
-   "tam": 104
+   "tam": 104,
+   "voz": 0.938
   },
   {
-   "t": 13.4,
+   "t": 15.37,
    "txt": "*Quinze mil reais.*",
-   "tam": 112
+   "tam": 112,
+   "voz": 0.77
   },
   {
-   "t": 14.6,
-   "txt": "Segundo a *polícia.*"
+   "t": 16.21,
+   "txt": "Segundo a *polícia.*",
+   "voz": 0.83
   },
   {
-   "t": 15.6,
+   "t": 17.46,
    "txt": "Trinta de *junho.*",
-   "tam": 112
+   "tam": 112,
+   "voz": 1.02
   },
   {
-   "t": 16.4,
-   "txt": "Criminosos usam esse acesso para entrar no sistema que liga bancos ao *Pix.*",
-   "tam": 72,
-   "y": 465
+   "t": 18.61,
+   "txt": "Criminosos usam esse acesso para entrar em um sistema que liga os bancos ao *Pix.*",
+   "tam": 70,
+   "y": 465,
+   "voz": 4.01
   },
   {
-   "t": 19.2,
+   "t": 22.92,
    "txt": "Contas *reserva.*",
-   "tam": 104
+   "tam": 104,
+   "voz": 0.74
   },
   {
-   "t": 20.4,
+   "t": 23.75,
    "txt": "Só de *uma* delas…",
-   "tam": 92
+   "tam": 92,
+   "voz": 0.84
   },
   {
-   "t": 21.4,
+   "t": 24.79,
    "txt": "mais de *quinhentos milhões.*",
    "tam": 88,
-   "faixa": 1
+   "faixa": 1,
+   "voz": 1.2
   },
   {
-   "t": 23.8,
+   "t": 26.11,
    "txt": ""
   },
   {
-   "t": 24.4,
+   "t": 26.71,
    "txt": "*Quinhentos milhões.*",
    "tam": 110,
-   "faixa": 1
+   "faixa": 1,
+   "voz": 0.99
   },
   {
-   "t": 25.8,
+   "t": 28.0,
    "txt": "Por *quinze mil.*",
    "tam": 112,
-   "faixa": 1
+   "faixa": 1,
+   "voz": 0.84
   },
   {
-   "t": 27.6,
-   "txt": "Dias depois, ele é *preso.*"
+   "t": 29.045,
+   "txt": "Dias depois, ele é *preso.*",
+   "voz": 1.42
   },
   {
-   "t": 28.9,
+   "t": 30.585,
    "txt": "A defesa diz que ele foi *manipulado.*",
-   "tam": 80
+   "tam": 80,
+   "voz": 2.1
   },
   {
-   "t": 30.4,
+   "t": 33.235,
    "txt": "*Repara.*",
    "tam": 170,
-   "y": 470
+   "y": 470,
+   "voz": 0.63
   },
   {
-   "t": 31.2,
-   "txt": "Ninguém quebrou um *código.*"
+   "t": 34.195,
+   "txt": "Ninguém quebrou um *código.*",
+   "voz": 1.36
   },
   {
-   "t": 32.6,
+   "t": 35.755,
    "txt": "Quebraram uma *pessoa.*",
-   "tam": 92
+   "tam": 92,
+   "voz": 1.38
   },
   {
-   "t": 34.0,
-   "txt": "Isso pode acontecer na *sua empresa.*"
+   "t": 37.365,
+   "txt": "Isso pode acontecer na *sua empresa.*",
+   "voz": 2.05
   },
   {
-   "t": 35.6,
+   "t": 39.625,
    "txt": "Quem acessa *o quê.*",
-   "tam": 92
+   "tam": 92,
+   "voz": 1.11
   },
   {
-   "t": 36.8,
-   "txt": "Contrato de *sigilo.*",
-   "tam": 92
+   "t": 40.885,
+   "txt": "Contratos de *sigilo.*",
+   "tam": 92,
+   "voz": 1.24
   },
   {
-   "t": 38.0,
+   "t": 42.295,
    "txt": "Plano para as primeiras *72 horas.*",
-   "tam": 80
+   "tam": 80,
+   "voz": 2.09
   },
   {
-   "t": 39.6,
+   "t": 44.635,
    "txt": "O maior ataque ao Pix… começou na porta de um *bar.*",
    "tam": 70,
    "y": 440,
-   "papel": false
+   "papel": false,
+   "voz": 2.47
   },
   {
-   "t": 42.0,
+   "t": 47.495,
    "txt": "Comenta *INCIDENTE* que eu te mando o roteiro.",
    "tam": 72,
-   "y": 370
+   "y": 370,
+   "voz": 2.38
   },
   {
-   "t": 44.4,
+   "t": 50.055,
    "txt": "E segue: o próximo episódio *já vem aí.*",
    "tam": 72,
-   "y": 370
+   "y": 370,
+   "voz": 2.26
   }
  ],
  "cenas": [
@@ -487,66 +517,8 @@
    ],
    "els": [
     {
-     "tipo": "etiqueta",
-     "t": "f12+0.3",
-     "txt": "BANCOS",
-     "tam": 64,
-     "x": 250,
-     "y": 800,
-     "rot": -3
-    },
-    {
-     "tipo": "etiqueta",
-     "t": "f12+0.55",
-     "txt": "SISTEMA",
-     "tam": 74,
-     "x": 540,
-     "y": 1060,
-     "rot": 2,
-     "cor": "ouro"
-    },
-    {
-     "tipo": "etiqueta",
-     "t": "f12+0.8",
-     "txt": "PIX",
-     "tam": 64,
-     "x": 830,
-     "y": 800,
-     "rot": 4
-    },
-    {
-     "tipo": "linha",
-     "t": "f12+0.7",
-     "de": [
-      270,
-      860
-     ],
-     "para": [
-      430,
-      1000
-     ],
-     "cor": "branco",
-     "larg": 8,
-     "dur": 0.25
-    },
-    {
-     "tipo": "linha",
-     "t": "f12+0.95",
-     "de": [
-      650,
-      1000
-     ],
-     "para": [
-      810,
-      860
-     ],
-     "cor": "branco",
-     "larg": 8,
-     "dur": 0.25
-    },
-    {
      "tipo": "png",
-     "t": "f12+1.35",
+     "t": "f12+0.65",
      "png": "invasao-ep1/post-it.png",
      "w": 300,
      "x": 270,
@@ -556,8 +528,28 @@
      "impacto": 1
     },
     {
+     "tipo": "etiqueta",
+     "t": "f12+0.9",
+     "txt": "acesso vendido",
+     "tam": 46,
+     "x": 640,
+     "y": 1340,
+     "rot": 3,
+     "cor": "verm"
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f12+1.75",
+     "txt": "SISTEMA",
+     "tam": 74,
+     "x": 540,
+     "y": 1060,
+     "rot": 2,
+     "cor": "ouro"
+    },
+    {
      "tipo": "seta",
-     "t": "f12+1.7",
+     "t": "f12+1.95",
      "de": [
       430,
       1330
@@ -570,14 +562,53 @@
      "dur": 0.35
     },
     {
+     "tipo": "linha",
+     "t": "f12+2.95",
+     "de": [
+      270,
+      870
+     ],
+     "para": [
+      430,
+      1000
+     ],
+     "cor": "branco",
+     "larg": 8,
+     "dur": 0.25
+    },
+    {
      "tipo": "etiqueta",
-     "t": "f12+2.0",
-     "txt": "acesso vendido",
-     "tam": 46,
-     "x": 640,
-     "y": 1340,
-     "rot": 3,
-     "cor": "verm"
+     "t": "f12+2.85",
+     "txt": "BANCOS",
+     "tam": 64,
+     "x": 250,
+     "y": 810,
+     "rot": -3
+    },
+    {
+     "tipo": "linha",
+     "t": "f12+3.45",
+     "de": [
+      650,
+      1000
+     ],
+     "para": [
+      810,
+      870
+     ],
+     "cor": "branco",
+     "larg": 8,
+     "dur": 0.25
+    },
+    {
+     "tipo": "etiqueta",
+     "t": "f12+3.55",
+     "txt": "PIX",
+     "tam": 64,
+     "x": 830,
+     "y": 810,
+     "rot": 4,
+     "impacto": 1
     }
    ]
   },
@@ -639,10 +670,10 @@
    "fala": 15,
    "fundo": {
     "tipo": "quadrados",
-    "dur": 2.3,
+    "dur": 1.75,
     "volta": [
-     4.3,
-     1.0
+     3.11,
+     0.85
     ]
    },
    "cam": [
@@ -652,20 +683,20 @@
    "els": [
     {
      "tipo": "etiqueta",
-     "t": 21.42,
+     "t": "f15+0.02",
      "txt": "1 quadrado = R$ 15 mil",
      "tam": 52,
      "x": 540,
      "y": 1330,
      "rot": -2,
-     "ate": 22.4
+     "ate": "f15+0.75"
     },
     {
      "tipo": "contador",
-     "t": 22.2,
+     "t": "f15+0.45",
      "de": 15000,
      "para": 500000000,
-     "dur": 1.3,
+     "dur": 0.95,
      "x": 540,
      "y": 1000,
      "tam": 92,
@@ -684,13 +715,13 @@
     },
     {
      "tipo": "circulo",
-     "t": "f18+0.95",
+     "t": "f18+0.72",
      "x": 540,
      "y": 1075,
      "rx": 190,
      "ry": 190,
      "larg": 15,
-     "dur": 0.4
+     "dur": 0.3
     }
    ]
   },
@@ -878,7 +909,7 @@
      "t": "f25",
      "itens": [
       "Quem acessa o quê",
-      "Contrato de sigilo",
+      "Contratos de sigilo",
       "Plano de 72 horas"
      ],
      "marcas": [
