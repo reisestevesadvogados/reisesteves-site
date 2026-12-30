@@ -1,0 +1,54 @@
+{
+ "categoria": "DIREITO DO CONSUMIDOR",
+ "foto": "aeroporto-sala-embarque",
+ "ig_fx": 0.5,
+ "slides": [
+  {
+   "titulo": "Voo cancelado por \"questão técnica\"? *Seus direitos*"
+  },
+  {
+   "titulo": "O que a lei considera *força maior*",
+   "texto": "Na aviação, a Lei 14.034/2020 lista:",
+   "itens": [
+    "Clima que impede pouso ou decolagem",
+    "Aeroporto sem infraestrutura disponível",
+    "Ordens de autoridades",
+    "Pandemia e atos de governo ligados a ela"
+   ]
+  },
+  {
+   "titulo": "Manutenção, tripulação e malha são *risco da empresa*",
+   "texto": "Problemas internos costumam ser tratados pelos tribunais como \"fortuito interno\": fazem parte do negócio e, em regra, não afastam a responsabilidade da companhia."
+  },
+  {
+   "titulo": "A assistência *não depende do motivo*",
+   "itens": [
+    "A partir de 2 horas: alimentação",
+    "A partir de 4 horas, com pernoite: hotel e transporte de ida e volta",
+    "Vale até em caso de clima ruim"
+   ]
+  },
+  {
+   "titulo": "Cancelou ou atrasou mais de 4 horas? *A escolha é sua*",
+   "itens": [
+    "Reacomodação no próximo voo, inclusive de outra companhia",
+    "Remarcação na data que preferir",
+    "Reembolso integral, com as taxas",
+    "Outro meio de transporte, quando viável"
+   ]
+  },
+  {
+   "titulo": "As ações contra aéreas *não estão todas paradas*",
+   "texto": "O STF (Tema 1.417) suspendeu só os processos que discutem força maior, como o clima. Casos de falha do serviço ou problema interno seguem tramitando."
+  },
+  {
+   "titulo": "Teve o voo cancelado? *Faça isto agora*",
+   "itens": [
+    "Peça o motivo por escrito, no app ou no chat",
+    "Guarde prints, cartões de embarque e recibos",
+    "Anote prejuízos: hotel, evento, trabalho",
+    "Sem solução, reclame no Consumidor.gov.br"
+   ]
+  }
+ ]
+}

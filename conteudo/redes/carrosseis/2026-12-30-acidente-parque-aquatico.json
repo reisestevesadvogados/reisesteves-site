@@ -1,0 +1,49 @@
+{
+ "categoria": "DIREITO DO CONSUMIDOR",
+ "foto": "parque-aquatico-toboagua",
+ "ig_fx": 0.5,
+ "slides": [
+  {
+   "titulo": "Acidente em parque aquático, clube ou hotel: *quem responde?*"
+  },
+  {
+   "titulo": "O *caso*",
+   "texto": "Uma visitante foi projetada para fora do toboágua, fraturou a clavícula e ficou incapacitada para o trabalho. A sentença é da 20ª Vara Cível do Rio e ainda cabe recurso."
+  },
+  {
+   "titulo": "O que a Justiça *fixou*",
+   "itens": [
+    "Pensão em parcela única: cerca de R$ 11,1 milhões",
+    "Dano moral (R$ 150 mil) e estético (R$ 60 mil)",
+    "R$ 70 mil ao marido e a cada um dos 3 filhos",
+    "Custeio de tratamentos vitalícios"
+   ]
+  },
+  {
+   "titulo": "Por que o parque *responde*",
+   "texto": "Pelo Código de Defesa do Consumidor (art. 14), o fornecedor responde por defeito no serviço, mesmo sem culpa. Cabe a ele provar que não houve falha ou que a culpa foi só do visitante."
+  },
+  {
+   "titulo": "A mesma regra vale, em geral, para",
+   "itens": [
+    "Clubes e piscinas",
+    "Hotéis e resorts",
+    "Buffets e brinquedos de festas",
+    "Passeios e atrações turísticas"
+   ]
+  },
+  {
+   "titulo": "Na hora do acidente, *faça isto*",
+   "itens": [
+    "Atendimento médico e guarda dos laudos",
+    "Registro da ocorrência por escrito",
+    "Fotos do local e das placas",
+    "Contato de testemunhas e recibos"
+   ]
+  },
+  {
+   "titulo": "Prazo e *cuidados*",
+   "texto": "Em regra, são 5 anos para pedir indenização (art. 27 do CDC). A conduta do visitante e as regras do brinquedo também entram na análise, caso a caso."
+  }
+ ]
+}

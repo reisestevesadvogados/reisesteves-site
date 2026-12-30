@@ -1,0 +1,47 @@
+{
+ "categoria": "DIREITO EMPRESARIAL",
+ "foto": "clinica-corredor-claro",
+ "ig_fx": 0.5,
+ "slides": [
+  {
+   "titulo": "CBS ficou para março. *O que a sua clínica faz até lá?*"
+  },
+  {
+   "titulo": "Janeiro e fevereiro: *o caixa segue igual*",
+   "itens": [
+    "PIS, Cofins e ISS continuam como em 2026",
+    "CBS (10,4%) e IBS (0,1%) só aparecem na nota, sem pagamento",
+    "Erro nesses campos não gera multa para quem segue o programa de conformidade"
+   ]
+  },
+  {
+   "titulo": "Atende como pessoa física? *Veja o CNPJ técnico*",
+   "texto": "É o cadastro que identifica médicos e outros profissionais como contribuintes da CBS e do IBS. Não abre empresa e não substitui o CPF.",
+   "itens": [
+    "Feito no serviço PFAE, no gov.br",
+    "Sistema aberto até 28 de fevereiro"
+   ]
+  },
+  {
+   "titulo": "A redução de 60% da saúde *não é automática*",
+   "texto": "Ela depende do código do serviço (NBS) informado na nota. Um código errado pode levar à alíquota cheia. Vale revisar o cadastro de cada procedimento."
+  },
+  {
+   "titulo": "Folha de pagamento *não gera crédito*",
+   "texto": "Na CBS, aluguel, materiais, equipamentos e energia podem gerar crédito. Folha e pró-labore, não. Isso muda a conta do modelo de contratação dos médicos."
+  },
+  {
+   "titulo": "Contratos com hospitais e operadoras *pedem revisão*",
+   "texto": "Com o tributo destacado na nota, contratos antigos podem precisar de cláusula de reequilíbrio. Março é o momento de renegociar tabelas e reajustes."
+  },
+  {
+   "titulo": "Checklist *até 28 de fevereiro*",
+   "itens": [
+    "Códigos NBS corretos no emissor de notas",
+    "CNPJ técnico de quem atende como pessoa física",
+    "Contratos com hospitais e convênios revisados",
+    "Simulação do regime com o contador"
+   ]
+  }
+ ]
+}
