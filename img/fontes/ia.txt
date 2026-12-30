@@ -31,3 +31,7 @@ socios/azul-bracos.png
 socios/azul-celular.png
 socios/marinho-bracos.png
 socios/dupla-celular.png
+# enviadas pelo Dr. Murilo em 30/12 (Gemini)
+parque-aquatico-toboagua.jpg
+clinica-corredor-claro.jpg
+aeroporto-sala-embarque.jpg
