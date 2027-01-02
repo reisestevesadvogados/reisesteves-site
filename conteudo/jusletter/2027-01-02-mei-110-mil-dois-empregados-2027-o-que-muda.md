@@ -12,6 +12,7 @@ ig_sub: O que muda em 2027 e o que conferir antes de contratar
 ig_hook: MEI pode ter *dois empregados*. E agora?
 ig_card: Teto sobe para R$ 110 mil por ano. Quem contrata segue a CLT, com carteira assinada e jornada de até 42 horas.
 ig_focus: 0.5
+ig_fx: 0.56
 sources: Brasil 247 (com Agência Sebrae)|https://www.brasil247.com/sebrae/mei-podera-faturar-ate-r-110-mil-a-partir-de-sexta-feira-1o; Ministério do Empreendedorismo (Teto do MEI)|https://www.gov.br/memp/pt-br/teto-do-mei; Revista Cenarium|https://revistacenarium.com.br/novas-leis-em-2027-veja-o-que-muda-nos-direitos-impostos-e-servicos-publicos/
 ---
 Para quase 18 milhões de microempreendedores individuais, 2027 começou com duas mudanças aguardadas. Desde **1º de janeiro**, o **MEI pode faturar até R$ 110 mil por ano**, e não mais R$ 81 mil, e pode manter **até dois empregados registrados** ao mesmo tempo. As regras estão na **Lei Complementar 238/2026**, parte do programa Prospera MEI, sancionada em outubro. Para 2028, o teto previsto é de R$ 140 mil.

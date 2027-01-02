@@ -35,3 +35,6 @@ socios/dupla-celular.png
 parque-aquatico-toboagua.jpg
 clinica-corredor-claro.jpg
 aeroporto-sala-embarque.jpg
+# enviadas pelo Dr. Murilo em 02/01/2027 (Gemini)
+cartao-credito-fatura-maos.jpg
+mei-padaria-funcionaria.jpg
